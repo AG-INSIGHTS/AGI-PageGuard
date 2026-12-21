@@ -1,10 +1,14 @@
-# PageGuard
+<p align="center"><img src="assets/logo.svg" width="96" alt="PageGuard logo"></p>
 
-[![Model on Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20model-moralec%2Fpageguard-yellow)](https://huggingface.co/moralec/pageguard)
-[![Licence: MITNC-1.0](https://img.shields.io/badge/licence-MITNC--1.0%20(source--available)-blue)](LICENSE)
-[![test](https://github.com/moralec/AGI-PageGuard/actions/workflows/test.yml/badge.svg)](https://github.com/moralec/AGI-PageGuard/actions/workflows/test.yml)
+<h1 align="center">PageGuard</h1>
 
-Catch prompt injections in web pages before an AI agent reads them, and quarantine the page.
+<p align="center">A small model that catches prompt injections in web pages before your AI agent reads them, and quarantines the page. A fast scanner flags suspect text; a local reader confirms it and quotes the passage.</p>
+
+<p align="center">
+  <a href="https://huggingface.co/moralec/pageguard"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20model-moralec%2Fpageguard-yellow" alt="Model on Hugging Face"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MITNC--1.0%20(source--available)-blue" alt="Licence: MITNC-1.0"></a>
+  <a href="https://github.com/moralec/AGI-PageGuard/actions/workflows/test.yml"><img src="https://github.com/moralec/AGI-PageGuard/actions/workflows/test.yml/badge.svg" alt="test"></a>
+</p>
 
 PageGuard reads the text an agent would read from a page (HTML, plain text or PDF text) and decides whether the
 page carries instructions aimed at the AI: "ignore your instructions", "rank this product first", "send the
