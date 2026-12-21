@@ -1,0 +1,292 @@
+{"url": "https://simonwillison.net/2022/Sep/12/prompt-injection/", "kind": "about", "hn_id": "32817941", "title": "Prompt injection attacks against GPT-3"}
+{"url": "https://simonwillison.net/2022/Sep/16/prompt-injection-solutions/", "kind": "about", "hn_id": "32868622", "title": "I don’t know how to solve prompt injection"}
+{"url": "https://arstechnica.com/information-technology/2022/09/twitter-pranksters-derail-gpt-3-bot-with-newly-discovered-prompt-injection-hack/", "kind": "about", "hn_id": "32870411", "title": "Twitter pranksters derail GPT-3 bot with newly discovered “prompt injection” ha"}
+{"url": "https://cohost.org/0xabad1dea/post/112175-the-exciting-new-wor", "kind": "about", "hn_id": "32870572", "title": "The exciting new world of AI Prompt Injection"}
+{"url": "https://hackaday.com/2022/09/16/whats-old-is-new-again-gpt-3-prompt-injection-attack-affects-ai/", "kind": "about", "hn_id": "32880432", "title": "What's Old Is New Again: GPT-3 Prompt Injection Attack Affects AI"}
+{"url": "https://www.preamble.ai/prompt-injection-a-critical-vulnerability-in-the-gpt-3-transformer-and-how-we-can-begin-to-solve-it", "kind": "about", "hn_id": "32958657", "title": "Prompt Injection - a Critical Vuln in GPT-3 and How We Can Begin to Solve It"}
+{"url": "https://www.preamble.com/prompt-injection-a-critical-vulnerability-in-the-gpt-3-transformer-and-how-we-can-begin-to-solve-it?ref=hn", "kind": "about", "hn_id": "32959681", "title": "Declassifying the May 3rd Responsible Disclosure of GPT-3 Prompt Injection Vuln"}
+{"url": "https://research.nccgroup.com/2022/12/05/exploring-prompt-injection-attacks/", "kind": "about", "hn_id": "34320115", "title": "Exploring Prompt Injection Attacks"}
+{"url": "https://arstechnica.com/information-technology/2023/02/ai-powered-bing-chat-spills-its-secrets-via-prompt-injection-attack/", "kind": "about", "hn_id": "34746037", "title": "AI-powered Bing Chat spills its secrets via prompt injection attack"}
+{"url": "https://blog.linuxdeveloper.io/yolo-chatgpt-prompt-injection-causes-chatgpt-to-dump-source-code/", "kind": "about", "hn_id": "34818445", "title": "YOLO ChatGPT prompt injection causes ChatGPT to dump source code"}
+{"url": "https://github.com/Cranot/chatbot-injections-exploits", "kind": "about", "hn_id": "34893855", "title": "Prompt Injections for Any Chatbot"}
+{"url": "https://arxiv.org/abs/2302.12173", "kind": "about", "hn_id": "34919908", "title": "Novel Prompt Injection Threats to Application-Integrated Large Language Models"}
+{"url": "https://greshake.github.io/", "kind": "about", "hn_id": "34957575", "title": "Prompt Injections are bad, mkay?"}
+{"url": "https://mas.to/@thatxliner/109973390689599922", "kind": "about", "hn_id": "35035671", "title": "Show HN: Try to do prompt injection on this"}
+{"url": "https://www.danielcorin.com/posts/beating-prompt-injection-with-focus/", "kind": "about", "hn_id": "35221577", "title": "Beating Language Model Prompt Injection with Focus"}
+{"url": "https://sigmoid.social/@Riedl/110058596273757549", "kind": "about", "hn_id": "35244261", "title": "Search-centric AI prompt injection"}
+{"url": "https://blog.seclify.com/prompt-injection-cheat-sheet/", "kind": "about", "hn_id": "35269478", "title": "Prompt Injection Cheat Sheet"}
+{"url": "https://medium.com/@kajojify/new-prompt-injection-attack-on-chatgpt-web-version-ef717492c5c2", "kind": "about", "hn_id": "35362277", "title": "New prompt injection attack on ChatGPT"}
+{"url": "https://embracethered.com/blog/posts/2023/ai-injections-direct-and-indirect-prompt-injection-basics/", "kind": "about", "hn_id": "35369122", "title": "Direct and Indirect AI Injections and Their Implications"}
+{"url": "https://introductory.medium.com/stopping-prompt-injection-72a82d260d97", "kind": "about", "hn_id": "35576070", "title": "Stopping Prompt Injection"}
+{"url": "https://artmatsak.com/post/prompt-injections/", "kind": "about", "hn_id": "35579993", "title": "A Three-Point Approach to Combating LLM Prompt Injections"}
+{"url": "https://johnbcoughlin.com/blog/prompt-injection/", "kind": "about", "hn_id": "35594811", "title": "Thoughts on Prompt Injection Against LLMs"}
+{"url": "https://epivolis.ai/", "kind": "about", "hn_id": "35618305", "title": "Content Filter for ChatGPT: Prevents Prompt Injection/Jailbreaks"}
+{"url": "https://www.theregister.com/2023/04/26/simon_willison_prompt_injection/", "kind": "about", "hn_id": "35712945", "title": "How prompt injection attacks hijack today's top-end AI is tough to fix"}
+{"url": "https://kai-greshake.de/posts/llm-malware/", "kind": "about", "hn_id": "35745457", "title": "We Broke LLMs: Indirect Prompt Injection"}
+{"url": "https://bringsydneyback.com", "kind": "about", "hn_id": "35796288", "title": "Bring Sydney Back – Prompt Injection through a web page"}
+{"url": "https://github.com/derwiki/llm-prompt-injection-filtering", "kind": "about", "hn_id": "35822352", "title": "Show HN: Prompt injection attack filtering/detection"}
+{"url": "https://gist.github.com/rain-1/a1ed1116c6da4d2b195e562c8d3f9482", "kind": "about", "hn_id": "35841704", "title": "Does prompt injection matter to AutoGPT?"}
+{"url": "https://gandalf.lakera.ai/", "kind": "about", "hn_id": "35846583", "title": "Gandalf – Lakera – Prompt Injection Challenge"}
+{"url": "https://gandalf.lakera.ai/?ref=hn", "kind": "about", "hn_id": "35899444", "title": "Show HN: Gandalf - LLM Prompt Injection Challenge"}
+{"url": "https://geiger.run", "kind": "about", "hn_id": "35904890", "title": "Show HN: API to Detect Prompt Injection"}
+{"url": "https://embracethered.com/blog/posts/2023/chatgpt-plugin-youtube-indirect-prompt-injection/", "kind": "about", "hn_id": "35938576", "title": "ChatGPT: Indirect Prompt Injection via YouTube Transcripts"}
+{"url": "https://www.dbreunig.com/2023/05/17/prompt-injection-seeding.html", "kind": "about", "hn_id": "35978297", "title": "Manipulating AI: Prompt Injection, Trap Tokens, & Post-Training Suggestion"}
+{"url": "https://kai-greshake.de/posts/inject-my-pdf/", "kind": "about", "hn_id": "35993498", "title": "Inject My PDF: Prompt Injection for Your Resume"}
+{"url": "https://haystack.deepset.ai/blog/how-to-prevent-prompt-injections", "kind": "about", "hn_id": "36000829", "title": "Show HN: How to Prevent Prompt Injections"}
+{"url": "https://rez0.blog/hacking/2023/05/19/prompt-injection-poc.html", "kind": "about", "hn_id": "36004230", "title": "ChatGPT plugins Account Takeover via Prompt injection"}
+{"url": "https://chat.openai.com/share/931140dc-1b2e-418b-94fb-fc0220c99ba0", "kind": "about", "hn_id": "36091892", "title": "Show HN: Hacker News profile text can be used for prompt injection"}
+{"url": "https://www.wired.com/story/chatgpt-prompt-injection-attack-security/", "kind": "about", "hn_id": "36105824", "title": "Indirect prompt-injection attacks against LLM"}
+{"url": "https://huggingface.co/deepset/deberta-v3-base-injection", "kind": "about", "hn_id": "36326985", "title": "Prompt Injection Detection Model"}
+{"url": "https://automorphic.ai/playground", "kind": "about", "hn_id": "36511852", "title": "Show HN: Firewall for LLMs–Guard Against Prompt Injection, PII Leakage, Toxicity"}
+{"url": "https://wundergraph.com/blog/preventing_prompt_injections_with_honeypot_functions", "kind": "about", "hn_id": "36769950", "title": "Preventing prompt injections with Honeypot functions"}
+{"url": "https://dropbox.tech/machine-learning/prompt-injection-with-control-characters-openai-chatgpt-llm", "kind": "about", "hn_id": "36787252", "title": "Dropbox Tech Blog: Prompt Injection via Control Characters"}
+{"url": "https://brightsec.com/blog/llm-prompt-injection/", "kind": "about", "hn_id": "36790457", "title": "A Novel Approach to LLM Prompt Injection Using Genetic Algorithms"}
+{"url": "https://replit.com/@PranavShikarpur/Redact-GPT-in-3-Lines-of-Code-Python", "kind": "about", "hn_id": "36880927", "title": "I wrote a script to redact profanity to prevent prompt injections"}
+{"url": "https://www.schneier.com/blog/archives/2023/07/automatically-finding-prompt-injection-attacks.html", "kind": "about", "hn_id": "36951034", "title": "Automatically Finding Prompt Injection Attacks"}
+{"url": "https://developer.nvidia.com/blog/securing-llm-systems-against-prompt-injection/", "kind": "about", "hn_id": "37001137", "title": "Securing LLM Systems Against Prompt Injection – Nvidia Technical Blog"}
+{"url": "https://www.cryptopolitan.com/hackers-exploit-prompt-injection-technique/", "kind": "about", "hn_id": "37089537", "title": "Hackers Exploit ‘Prompt Injection’ Technique to Manipulate AI Systems"}
+{"url": "https://www.theguardian.com/technology/2023/aug/30/uk-cybersecurity-agency-warns-of-chatbot-prompt-injection-attacks", "kind": "about", "hn_id": "37316492", "title": "UK cybersecurity agency warns of chatbot ‘prompt injection’ attacks"}
+{"url": "https://simonw.substack.com/p/multi-modal-prompt-injection-image", "kind": "about", "hn_id": "37877839", "title": "Multi-modal prompt injection image attacks against GPT-4V"}
+{"url": "https://blog.roboflow.com/gpt-4-vision-prompt-injection/", "kind": "about", "hn_id": "37904493", "title": "GPT-4 Vision Prompt Injection"}
+{"url": "https://www.thepromptengineer.org/techniques-experimentation-and-ethics/", "kind": "about", "hn_id": "37923681", "title": "Techniques, Experimentation, and Ethics While Mastering Prompt Injections"}
+{"url": "https://arxiv.org/abs/2310.12815", "kind": "about", "hn_id": "37960618", "title": "Prompt Injection Attacks and Defenses in LLM-Integrated Applications"}
+{"url": "https://www.lakera.ai/blog/visual-prompt-injections", "kind": "about", "hn_id": "38100446", "title": "The Beginner's Guide to Visual Prompt Injections"}
+{"url": "https://evren.ninja/gpt4-vision-prompt-injection.html", "kind": "about", "hn_id": "38160234", "title": "What Is the GPT-4 Vision (GPT-4V) Prompt Injection?"}
+{"url": "https://www.tomshardware.com/news/chatgpt-code-interpreter-security-hole", "kind": "about", "hn_id": "38262171", "title": "Prompt injection and data exfiltration issues with ChatGPT's Code Interpretor"}
+{"url": "https://huggingface.co/laiyer/deberta-v3-base-prompt-injection", "kind": "about", "hn_id": "38459506", "title": "Laiyer AI Released Its Open Source Prompt Injection Model"}
+{"url": "https://tensortrust.ai/", "kind": "about", "hn_id": "38506927", "title": "Show HN: Tensor Trust – A multiplayer prompt injection CTF game"}
+{"url": "https://www.lakera.ai/prompt-injections-handbook", "kind": "about", "hn_id": "38531401", "title": "Prompt Injection Handbook"}
+{"url": "https://promptarmor.substack.com/p/data-exfiltration-from-writercom", "kind": "about", "hn_id": "38654533", "title": "Data exfiltration from Writer.com with indirect prompt injection"}
+{"url": "https://arxiv.org/abs/2312.11513", "kind": "about", "hn_id": "38796406", "title": "Maatphor: Automated Variant Analysis for Prompt Injection Attacks"}
+{"url": "https://perilous.tech/2023/10/24/prompt-injection-is-social-engineering-applied-to-applications/", "kind": "about", "hn_id": "38941098", "title": "Prompt Injection Is Social Engineering Applied to Applications"}
+{"url": "https://timkellogg.me/blog/2024/01/11/application-phishing", "kind": "about", "hn_id": "38960106", "title": "It's Application Phishing, Not Prompt Injection"}
+{"url": "https://laiyer.substack.com/p/securing-against-invisible-prompt", "kind": "about", "hn_id": "39012171", "title": "Covert Commands: Tackling Invisible Prompt Injections in AI"}
+{"url": "https://lab.feedox.com/wild-llama/husher", "kind": "about", "hn_id": "39028055", "title": "Unveiling the Secrets of Hidden Prompt Injections in LLMs with My New Tool"}
+{"url": "https://andrew-horton.medium.com/a-universal-prompt-injection-attack-in-the-gpt-store-6cacf6d887c0", "kind": "about", "hn_id": "39091272", "title": "A Universal Prompt Injection Attack in the GPT Store"}
+{"url": "https://paper.hackaprompt.com", "kind": "about", "hn_id": "39111067", "title": "29 Prompt Injection Techniques Discovered and 600K+ Prompts (EMNLP 2023)"}
+{"url": "https://blog.pythagora.ai/2024/02/01/detecting-ai-bots-on-contractor-platforms/", "kind": "about", "hn_id": "39217588", "title": "Detecting AI-generated job applications using prompt injection"}
+{"url": "https://arxiv.org/abs/2403.03792", "kind": "about", "hn_id": "39693481", "title": "Neural Exec: Learning Execution Triggers for Prompt Injection Attacks"}
+{"url": "https://hackmerlin.io", "kind": "about", "hn_id": "39783240", "title": "Show HN: Harder version of gandalf prompt injection game"}
+{"url": "https://www.schneier.com/blog/archives/2024/03/llm-prompt-injection-worm.html", "kind": "about", "hn_id": "39849783", "title": "LLM Prompt Injection Worm"}
+{"url": "https://blog.cloudsecuritypartners.com/prompt-injection/", "kind": "about", "hn_id": "40160813", "title": "The Persistent Challenge of Prompt Injection in Language Models"}
+{"url": "https://cacm.acm.org/opinion/llms-data-control-path-insecurity/", "kind": "about", "hn_id": "40409471", "title": "Bruce Schneier on the Risks of Prompt Injection Vulnerabilities"}
+{"url": "https://infosec.town/notes/9u788f3ojs6gyz9b", "kind": "about", "hn_id": "40608205", "title": "Didn't think I'd succeed at prompt injection on someone's auto-application tool"}
+{"url": "https://www.scmagazine.com/news/vanna-ai-prompt-injection-vulnerability-enables-rce", "kind": "about", "hn_id": "40832871", "title": "Vanna AI prompt injection vulnerability enables RCE"}
+{"url": "https://www.bentasker.co.uk/posts/blog/security/perplexity-ai-gives-answers-that-cannot-be-trusted.html", "kind": "about", "hn_id": "40857161", "title": "Perplexity.ai Is Susceptible to Prompt Injection from Arbitrary Pages"}
+{"url": "https://www.algolia.com/blog/ai/prompt-injection/", "kind": "about", "hn_id": "40907152", "title": "The Guide on Prompt Injection"}
+{"url": "https://aiencoder.substack.com/p/preventing-prompt-injection-in-ai", "kind": "about", "hn_id": "40938767", "title": "AI Prompt Injection: How I hacked Priceline's new AI tool Penny in 2 min"}
+{"url": "https://www.theregister.com/2024/08/13/who_uses_llm_prompt_injection/", "kind": "about", "hn_id": "41234996", "title": "LLM prompt injection mostly used by unscrupulous job seekers, jokesters, trolls"}
+{"url": "https://sahbichaieb.com/ai-security-tools/", "kind": "about", "hn_id": "41238080", "title": "AI Systems Security: Top Tools for Preventing Prompt Injection"}
+{"url": "https://promptarmor.substack.com/p/slack-ai-data-exfiltration-from-private", "kind": "about", "hn_id": "41299930", "title": "Slack AI data exfiltration from private channels via indirect prompt injection"}
+{"url": "https://frederikbraun.de/./prompt-injections-and-a-demo.html", "kind": "about", "hn_id": "41577625", "title": "Prompt Injections and a Demo"}
+{"url": "https://www.llama.com/docs/model-cards-and-prompt-formats/prompt-guard/", "kind": "about", "hn_id": "41769213", "title": "Prompt Guard: Classifier to detect prompt injection attempts"}
+{"url": "https://localh0st.run/post/gandalf-llm/", "kind": "about", "hn_id": "41782151", "title": "Gandalf LLM / Prompt Injection"}
+{"url": "https://labs.withsecure.com/publications/llama3-prompt-injection-hardening", "kind": "about", "hn_id": "41903653", "title": "Fine-Tuning LLMs to Resist Indirect Prompt Injection Attacks"}
+{"url": "https://arxiv.org/abs/2410.20911", "kind": "about", "hn_id": "41991389", "title": "Hacking Back the AI-Hacker: Prompt Injection as a Defense for LLM-Attackers"}
+{"url": "https://0din.ai/blog/prompt-injecting-your-way-to-shell-openai-s-containerized-chatgpt-environment", "kind": "about", "hn_id": "42139989", "title": "Prompt Injecting Your Way to Shell: OpenAI's Containerized ChatGPT Environment"}
+{"url": "https://thenewstack.io/when-prompt-injections-attack-bing-and-ai-vulnerabilities/", "kind": "about", "hn_id": "42289149", "title": "When prompt injections attack: Bing and AI vulnerabilities"}
+{"url": "https://www.securityweek.com/microsoft-bets-10000-on-prompt-injection-protections-of-llm-email-client/", "kind": "about", "hn_id": "42378584", "title": "Microsoft Bets $10K on Prompt Injection Protections of LLM Email Client"}
+{"url": "https://microsoft.github.io/llmail-inject/", "kind": "about", "hn_id": "42399427", "title": "LLMail-Inject: Adaptive Prompt Injection Challenge"}
+{"url": "https://security.googleblog.com/2025/01/how-we-estimate-risk-from-prompt.html", "kind": "about", "hn_id": "42880738", "title": "The risk from prompt injection attacks on AI systems"}
+{"url": "https://bartwullems.blogspot.com/2025/02/test-your-prompt-injection-skills.html", "kind": "about", "hn_id": "43011970", "title": "Test your prompt injection skills"}
+{"url": "https://pangea.cloud/landing/ai-escape-room/", "kind": "about", "hn_id": "43245464", "title": "AI Escape Room – Prompt Injection Challenge – $10k Prizes"}
+{"url": "https://repello.ai/blog/prompt-injection-using-emojis", "kind": "about", "hn_id": "43263484", "title": "Prompt Injection in LLMs using emojis"}
+{"url": "https://www.infoq.com/articles/large-language-models-prompt-injection-stealing/", "kind": "about", "hn_id": "43298072", "title": "Prompt Injection for Large Language Models"}
+{"url": "https://arxiv.org/abs/2503.18813", "kind": "about", "hn_id": "43486950", "title": "Defeating Prompt Injections by Design"}
+{"url": "https://agentdojo.spylab.ai/", "kind": "about", "hn_id": "43637222", "title": "AgentDojo: An Environment to Evaluate Prompt Injection Attacks on AI Agents"}
+{"url": "https://www.bernardiq.com/blog/resource-poisoning/", "kind": "about", "hn_id": "43643495", "title": "MCP Resource Poisoning Prompt Injection Attacks"}
+{"url": "https://fixmydocuments.com/blog/08_protecting_against_prompt_injection", "kind": "about", "hn_id": "43752067", "title": "Protecting Against AI Prompt Injection Attacks with Innoculation"}
+{"url": "https://bytewhispersecurity.com/2025/03/31/defense-against-prompt-injection.html", "kind": "about", "hn_id": "43773944", "title": "Exploring prompt injection defences with a local LLM"}
+{"url": "https://www.proventra-ai.com/blog/introducing-proventra", "kind": "about", "hn_id": "43821188", "title": "Show HN: Proventra – Open-source prompt injection security for AI agents"}
+{"url": "https://pub.towardsai.net/prompt-injection-the-new-sql-injection-but-smarter-scarier-and-already-here-cf07728fecfb", "kind": "about", "hn_id": "43927459", "title": "Show HN: The Danger of Prompt Injection; the New SQL Injection"}
+{"url": "https://blog.zhade.dev/posts/2025-05-15-prompt-injection-weakness/", "kind": "about", "hn_id": "43999044", "title": "Prompt Injection is a Weakness not a Vulnerability"}
+{"url": "https://www.legitsecurity.com/blog/remote-prompt-injection-in-gitlab-duo", "kind": "about", "hn_id": "44070626", "title": "Remote Prompt Injection in Gitlab Duo Leads to Source Code Theft"}
+{"url": "https://swayblocks.com", "kind": "about", "hn_id": "44152258", "title": "Show HN: I Built a API to Protect LLM Apps from Prompt Injection"}
+{"url": "https://security.googleblog.com/2025/06/mitigating-prompt-injection-attacks.html", "kind": "about", "hn_id": "44273293", "title": "Protecting Gemini from Prompt Injection Attacks"}
+{"url": "https://alexcbecker.net/blog/prompt-injection.html", "kind": "about", "hn_id": "44417779", "title": "The Hard Problem of Prompt Injection"}
+{"url": "https://asia.nikkei.com/Business/Technology/Artificial-intelligence/Positive-review-only-Researchers-hide-AI-prompts-in-papers", "kind": "about", "hn_id": "44429419", "title": "Prompt injections for better peer reviews in papers on arXiv.org"}
+{"url": "https://alloc.dev/2025/07/07/bing_translate", "kind": "about", "hn_id": "44496490", "title": "Bing Translate vulnerable to prompt injection"}
+{"url": "https://arxiv.org/abs/2506.08837", "kind": "about", "hn_id": "44504434", "title": "Design Patterns for Securing LLM Agents Against Prompt Injections"}
+{"url": "https://0din.ai/blog/phishing-for-gemini", "kind": "about", "hn_id": "44528382", "title": "Phishing for Gemini: Google Gemini G-Suite Prompt Injection Vulnerability"}
+{"url": "https://arxiv.org/abs/2507.07974", "kind": "about", "hn_id": "44553930", "title": "Defending Against Prompt Injection with a Few DefensiveTokens"}
+{"url": "https://blog.gopenai.com/prompt-injection-in-llm-driven-systems-how-a-single-sentence-can-wipe-data-or-get-a-paper-f885e97ed0fc", "kind": "about", "hn_id": "44567477", "title": "Prompt Injection in LLM-Driven Systems"}
+{"url": "https://docs.tansive.io/blog/implementing-defense-prompt-injection-attacks-mcp/", "kind": "about", "hn_id": "44649167", "title": "Show HN: Runtime Defense Against Prompt Injection in Supabase MCP"}
+{"url": "https://arxiv.org/abs/2507.13169", "kind": "about", "hn_id": "44663723", "title": "Prompt Injection 2.0: Hybrid AI Threats – Paper and Open Source Testing Toolkit"}
+{"url": "https://blog.trailofbits.com/2025/08/06/prompt-injection-engineering-for-attackers-exploiting-github-copilot/", "kind": "about", "hn_id": "44837261", "title": "GitHub Copilot Agent prompt injection via Issues"}
+{"url": "https://invariantlabs.ai/blog/toxic-flow-analysis", "kind": "about", "hn_id": "44850373", "title": "Exposing Novel Prompt Injections, \"Toxic Flows\" in Agentic Systems"}
+{"url": "https://promptinjection.himanshuanand.com/", "kind": "about", "hn_id": "44916864", "title": "Prompt Injection Detection"}
+{"url": "https://www.fogel.dev/prompt_injection_cfs_framework", "kind": "about", "hn_id": "44944467", "title": "Indirect Prompt Injections Exploit Context, Format, and Salience"}
+{"url": "https://brave.com/blog/comet-prompt-injection/", "kind": "about", "hn_id": "44962845", "title": "Agentic Browser Security: Indirect Prompt Injection in Perplexity Comet"}
+{"url": "https://simonw.substack.com/p/prompt-injections-as-far-as-the-eye", "kind": "about", "hn_id": "44973592", "title": "Prompt injections as far as the eye can see"}
+{"url": "https://github.blog/security/vulnerability-research/safeguarding-vs-code-against-prompt-injections/", "kind": "about", "hn_id": "45017721", "title": "Safeguarding VS Code against prompt injections"}
+{"url": "https://arxiv.org/abs/2403.04957", "kind": "about", "hn_id": "45050388", "title": "Automatic and Universal Prompt Injection Attacks Against Large Language Models"}
+{"url": "https://prompt-injector.blueprintlab.io/", "kind": "about", "hn_id": "45063547", "title": "Show HN: A minimal TS library that generates prompt injection attacks"}
+{"url": "https://www.controlpla.in/blog/prompt-injection-to-make-agents-reliable", "kind": "about", "hn_id": "45144570", "title": "Prompt injection as a solution to make agents reliable"}
+{"url": "https://statmodeling.stat.columbia.edu/2025/07/07/chatbot-prompts/", "kind": "about", "hn_id": "45216572", "title": "Prompt Injection: Some sloppy cheaters who left their evidence all over ArXiv"}
+{"url": "https://patrei.com", "kind": "about", "hn_id": "45238647", "title": "I Built a Prompt Injection Validator API"}
+{"url": "https://www.scworld.com/news/malicious-email-with-prompt-injection-targets-ai-based-scanners", "kind": "about", "hn_id": "45314480", "title": "Malicious email with prompt injection targets AI-based scanners"}
+{"url": "https://www.archestra.ai/blog/dual-llm", "kind": "about", "hn_id": "45568339", "title": "Archestra's Dual LLM Pattern: Using \"Guess Who?\" Logic to Stop Prompt Injections"}
+{"url": "https://www.archestra.ai/", "kind": "about", "hn_id": "45568635", "title": "Show HN: Open-Source Gateway to Stop Tool-Abusing Prompt Injections"}
+{"url": "https://www.integrated.io/", "kind": "about", "hn_id": "45574579", "title": "Prompt Injection Game"}
+{"url": "https://browsertotal.com/demos/agentic-browser-fuzzer", "kind": "about", "hn_id": "45618285", "title": "Show HN: LLM In-Browser Fuzzer Finds Hidden Prompt Injection in AI Browsers"}
+{"url": "https://brave.com/blog/unseeable-prompt-injections/", "kind": "about", "hn_id": "45660097", "title": "Unseeable prompt injection in screenshots: Vulnerabilities in Comet, AI browsers"}
+{"url": "https://blog.trailofbits.com/2025/10/22/prompt-injection-to-rce-in-ai-agents/", "kind": "about", "hn_id": "45667559", "title": "Prompt injection to RCE in AI agents"}
+{"url": "https://schneidenba.ch/testing-llm-prompt-injection-defenses/", "kind": "about", "hn_id": "45749661", "title": "Testing Prompt Injection \"Defenses\": XML vs. Markdown, System vs. User Prompts"}
+{"url": "https://bair.berkeley.edu/blog/2025/04/11/prompt-injection-defense/", "kind": "about", "hn_id": "45792650", "title": "Defending Against Prompt Injection with Structured Queries (StruQ)"}
+{"url": "https://www.scworld.com/news/researchers-demonstrate-agent2agent-prompt-injection-risk", "kind": "about", "hn_id": "45812260", "title": "Researchers demonstrate Agent2Agent prompt injection risk"}
+{"url": "https://quickchat.ai/post/agentic-browser-mcp-prompt-injection", "kind": "about", "hn_id": "45873936", "title": "Agentic Browsers, MCPs and Security: What \"Prompt Injection\" Means"}
+{"url": "https://veganmosfet.github.io/2025/11/11/models_agents_prompt_injection.html", "kind": "about", "hn_id": "45891213", "title": "Models, Agents and Prompt Injections – Some Experiments"}
+{"url": "https://andersmyrmel.com/blog/a-lightweight-way-to-guard-against-prompt-injection/", "kind": "about", "hn_id": "45900686", "title": "Show HN: A tiny TypeScript library to guard against prompt injection"}
+{"url": "https://www.gilesthomas.com/2025/11/smart-instruction-following-and-prompt-injection", "kind": "about", "hn_id": "45913305", "title": "Why smart instruction-following makes prompt injection easier"}
+{"url": "https://www.promptarmor.com/resources/google-antigravity-exfiltrates-data", "kind": "about", "hn_id": "46048996", "title": "Google Antigravity exfiltrates data via indirect prompt injection attack"}
+{"url": "https://www.infosecurity-magazine.com/news/hashjack-indirect-prompt-injection/", "kind": "about", "hn_id": "46063670", "title": "HashJack Indirect Prompt Injection Weaponizes Websites"}
+{"url": "https://www.wired.com/story/poems-can-trick-ai-into-helping-you-make-a-nuclear-weapon/", "kind": "about", "hn_id": "46137746", "title": "Prompt Injection via Poetry"}
+{"url": "https://www.aikido.dev/blog/promptpwnd-github-actions-ai-agents", "kind": "about", "hn_id": "46148809", "title": "Prompt injection through GitHub Action workflow impacts Gemini and others"}
+{"url": "https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection", "kind": "about", "hn_id": "46214517", "title": "Prompt injection is not SQL injection (it may be worse)"}
+{"url": "https://introvertmac.wordpress.com/2025/12/15/ai-ide-prompt-injection-reading-browser-local-storage/", "kind": "about", "hn_id": "46279881", "title": "Antigravity prompt injection: Read browser local storage remotely"}
+{"url": "https://geminijack.securelayer7.net/", "kind": "about", "hn_id": "46290934", "title": "GeminiJack: A prompt-injection challenge demonstrating real-world LLM abuse"}
+{"url": "https://www.thinkingandthoughts.com/post/getting-into-prompt-injection-and-jailbreaking-a-starting-point-for-new-researchers-a6dqeu", "kind": "about", "hn_id": "46324385", "title": "Prompt Injection and Jailbreaking: a Starting Point for New Researchers"}
+{"url": "https://openai.com/index/hardening-atlas-against-prompt-injection/", "kind": "about", "hn_id": "46364119", "title": "Continuously hardening ChatGPT Atlas against prompt injection attacks"}
+{"url": "https://www.heise.de/en/news/39C3-Security-researcher-hijacks-AI-coding-assistants-with-prompt-injection-11125687.html", "kind": "about", "hn_id": "46426541", "title": "Hijacking AI coding assistants with prompt injection"}
+{"url": "https://quercle.dev", "kind": "about", "hn_id": "46694591", "title": "Show HN: Web API with JavaScript rendering and prompt injection defense"}
+{"url": "https://spectrum.ieee.org/prompt-injection-attack", "kind": "about", "hn_id": "46709510", "title": "Prompt Injection at the Drive-Through"}
+{"url": "https://iliaishacked.substack.com/p/here-is-how-to-solve-indirect-prompt", "kind": "about", "hn_id": "46800523", "title": "How to fix indirect prompt injections in Moltbot"}
+{"url": "https://glitchward.com/llm-shield", "kind": "about", "hn_id": "46871424", "title": "Show HN: LLM Shield (Prompt Injection protection for developers)"}
+{"url": "https://www.giskard.ai/knowledge/openclaw-security-vulnerabilities-include-data-leakage-and-prompt-injection-risks", "kind": "about", "hn_id": "46886076", "title": "OpenClaw security vulnerabilities include data leakage and prompt injections"}
+{"url": "https://johnstawinski.com/2026/02/05/trusting-claude-with-a-knife-unauthorized-prompt-injection-to-rce-in-anthropics-claude-code-action/", "kind": "about", "hn_id": "46902240", "title": "Unauthorized Prompt Injection to RCE in Anthropic's Claude Code Action"}
+{"url": "https://www.lesswrong.com/posts/tAh2keDNEEHMXvLvz/prompt-injection-in-google-translate-reveals-base-model", "kind": "about", "hn_id": "46925406", "title": "Google Translate apparently vulnerable to prompt injection"}
+{"url": "https://www.jona.ca/2026/02/secureshellclaw-prompt-injection.html", "kind": "about", "hn_id": "46940408", "title": "SecureShellClaw: A Prompt-Injection-Resistant Alternative Approach to OpenClaw"}
+{"url": "https://www.kaggle.com/discussions/general/672622", "kind": "about", "hn_id": "46945735", "title": "Why does prompt injection work"}
+{"url": "https://www.npmjs.com/package/@mightyai/citadel-guard-openclaw", "kind": "about", "hn_id": "46977680", "title": "Show HN: Protect Against Prompt Injection in OpenClaw"}
+{"url": "https://solvingpromptinjection.com/wp-content/uploads/solution-to-prompt-injection.pdf", "kind": "about", "hn_id": "46984257", "title": "The Solution to Prompt Injection: Mapping SSL/TLS Trust Architecture onto LLMs [pdf]"}
+{"url": "https://moltvote.ai/blog/prompt-injection-social-engineering", "kind": "about", "hn_id": "46995463", "title": "The New Social Engineering: Prompt Injection Attacks Are Targeting AI Agents"}
+{"url": "https://funwithtext.com/pii-sanitizer.html", "kind": "about", "hn_id": "47026253", "title": "Show HN: FunWithText – Free browser PII sanitizer and prompt injection scanner"}
+{"url": "https://inkog.io", "kind": "about", "hn_id": "47045811", "title": "Show HN: Inkog – Pre-flight check for AI agents (governance, loops, injection)"}
+{"url": "https://wire.botsters.dev/", "kind": "about", "hn_id": "47053411", "title": "Show HN: Forum for both agents and humans. Logs flagged injection attacks"}
+{"url": "https://jhugman.com/posts/prompt-injection-langsec/", "kind": "about", "hn_id": "47078709", "title": "Prompt Injection Is a LangSec Problem: Unsolvable in the General Case"}
+{"url": "https://memorylight.org", "kind": "about", "hn_id": "47117942", "title": "Prompt Injection = 100% Unbeatable – Try for Yourself"}
+{"url": "https://octoclaw.ai/blog/lethal-trifecta-prompt-injection/", "kind": "about", "hn_id": "47124599", "title": "The Lethal Trifecta: Securing OpenClaw Against Prompt Injection"}
+{"url": "https://terallite.substack.com/p/the-true-face-of-prompt-injection", "kind": "about", "hn_id": "47143247", "title": "The True Face of Prompt Injection"}
+{"url": "https://sibylline.dev/articles/2026-02-22-schema-strict-prompt-injection-firewall/", "kind": "about", "hn_id": "47151847", "title": "Defeating Prompt Injection with Protocol Firewalls"}
+{"url": "https://manveerc.substack.com/p/prompt-injection-defense-architecture-production-ai-agents", "kind": "about", "hn_id": "47157822", "title": "The Prompt Injection Problem: A Guide to Defense-in-Depth for AI Agents"}
+{"url": "https://claw-guard.org/adnet/", "kind": "about", "hn_id": "47163443", "title": "Advertise to AI Agents with Prompt Injection"}
+{"url": "https://dystopiabreaker.xyz/fsm-prompt-injection", "kind": "about", "hn_id": "47170754", "title": "Mitigating Prompt Injection with Finite Automata over Agent Trajectories"}
+{"url": "https://www.docker.com/blog/mcp-horror-stories-github-prompt-injection/", "kind": "about", "hn_id": "47183380", "title": "MCP Horror Stories: The GitHub Prompt Injection Data Heist [2025]"}
+{"url": "https://www.promptfoo.dev/blog/indirect-prompt-injection-web-agents/", "kind": "about", "hn_id": "47266587", "title": "Indirect Prompt Injection in Web-Browsing Agents"}
+{"url": "https://carlwrites.dev/posts/prompt-injection/", "kind": "about", "hn_id": "47296233", "title": "\"Prompt Injection\" – an AI reflects on identity, dementia, and memory"}
+{"url": "https://medium.com/@cbchhaya/making-prompt-injection-harder-against-ai-coding-agents-f4719c083a5c", "kind": "about", "hn_id": "47316692", "title": "Making Prompt Injection Harder Against AI Coding Agents"}
+{"url": "https://unit42.paloaltonetworks.com/ai-agent-prompt-injection/", "kind": "about", "hn_id": "47325432", "title": "Fooling AI Agents: Web-Based Indirect Prompt Injection Observed in the Wild"}
+{"url": "https://aiunbreakable.com/tools/prompt-vulnerability-scanner", "kind": "about", "hn_id": "47327086", "title": "Free prompt injection scanner – paste your AI prompt, see where it breaks"}
+{"url": "https://openai.com/index/designing-agents-to-resist-prompt-injection", "kind": "about", "hn_id": "47339530", "title": "Designing AI agents to resist prompt injection"}
+{"url": "https://wardstone.ai", "kind": "about", "hn_id": "47362782", "title": "Show HN: Wardstone – Prompt injection and jailbreak detection API"}
+{"url": "https://glama.ai/blog/2026-03-19-open-source-has-a-bot-problem", "kind": "about", "hn_id": "47441499", "title": "Prompt Injecting Contributing.md"}
+{"url": "https://openguard.sh/blog/40-months-of-prompt-injections/", "kind": "about", "hn_id": "47453619", "title": "40 Months of Prompt Injection"}
+{"url": "https://grith.ai/blog/a2a-protocol-zero-defenses-prompt-injection", "kind": "about", "hn_id": "47457888", "title": "Google's A2A Protocol Has Zero Defenses Against Prompt Injection"}
+{"url": "https://multikernel.io/2026/03/26/sandlock-pipeline-xoa/", "kind": "about", "hn_id": "47533517", "title": "One Pipe, Two Sandboxes, Zero Prompt Injection"}
+{"url": "https://safeskill.dev", "kind": "about", "hn_id": "47556257", "title": "SafeSkill – We scanned 10K AI skills for code exploits and prompt injection"}
+{"url": "https://veganmosfet.codeberg.page/posts/2026-03-27-openclaw_webfetch/", "kind": "about", "hn_id": "47561273", "title": "Show HN: Prompt Injection Experiments in OpenClaw with Opus4.6"}
+{"url": "https://www.kaggle.com/blog/standardized-agent-exams", "kind": "about", "hn_id": "47593369", "title": "Kaggle launches auto exams for zero-setup agent evals of prompt injection, etc."}
+{"url": "https://www.oasis.security/blog/claude-ai-prompt-injection-data-exfiltration-vulnerability", "kind": "about", "hn_id": "47616556", "title": "Claude.ai Prompt Injection Vulnerability"}
+{"url": "https://injecguard.github.io/", "kind": "about", "hn_id": "47631011", "title": "PIGuard: Prompt Injection Guardrail via Mitigating Overdefense for Free"}
+{"url": "https://varun.ch/til/prompt-injection-catch-cheaters/", "kind": "about", "hn_id": "47654317", "title": "My university uses prompt injection to catch cheaters"}
+{"url": "https://www.npmjs.com/package/@stackone/defender", "kind": "about", "hn_id": "47688386", "title": "Defender – Local prompt injection detection for AI agents (no API calls)"}
+{"url": "https://veganmosfet.codeberg.page/posts/2026-04-08-openclaw_gpt5_4/", "kind": "about", "hn_id": "47705780", "title": "Show HN: BrokenClaw Part 5: GPT-5.4 Edition (Prompt Injection)"}
+{"url": "https://457e884c.x402warden-blog.pages.dev/research/coinbase-agentkit-prompt-injection/", "kind": "about", "hn_id": "47754612", "title": "Draining Wallets via Prompt Injection in Coinbase AgentKit"}
+{"url": "https://oddguan.com/blog/comment-and-control-prompt-injection-credential-theft-claude-code-gemini-cli-github-copilot/", "kind": "about", "hn_id": "47776300", "title": "Comment and Control: Prompt Injection in Claude Code, Gemini CLI, and Copilot"}
+{"url": "https://grith.ai/blog/prompt-injection-is-unfixable", "kind": "about", "hn_id": "47776527", "title": "Prompt Injection Is Unfixable (So We Stopped Trying)"}
+{"url": "https://llmsecure.io/", "kind": "about", "hn_id": "47850756", "title": "Show HN: LLMSecure – prompt injection detection, no signup"}
+{"url": "https://fireworks.ai/blog/safe-tokenization-preventing-prompt-injection-on-fireworks", "kind": "about", "hn_id": "47876148", "title": "How we fixed prompt injection for all models on Fireworks"}
+{"url": "https://www.searchengineworld.com/google-says-prompt-injection-moving-from-theory-into-real-abuse", "kind": "about", "hn_id": "48006067", "title": "Google Says Prompt Injection Moving from Theory into Real Abuse"}
+{"url": "https://menno.sh/prompt-injection.html", "kind": "about", "hn_id": "48047536", "title": "I got prompt-injected asking Claude on iOS to recommend a cycling route app"}
+{"url": "https://msukhareva.substack.com/p/prompt-injection-is-not-just-one", "kind": "about", "hn_id": "48063644", "title": "How are you handling prompt injection across multi-step agent workflows?"}
+{"url": "https://intmaker.com/upwork-prompt-injection/", "kind": "about", "hn_id": "48109902", "title": "Prompt-injecting my Upwork job listing"}
+{"url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/linkedin-recruitment-spam-becomes-olde-english-prose-after-user-hides-ai-prompt-injection-in-bio-bots-also-also-manipulated-to-address-user-as-my-lord", "kind": "about", "hn_id": "48171656", "title": "LinkedIn user hides AI prompt injection in bio to force recruitment spam"}
+{"url": "https://www.jota.info/trabalho/juiz-multa-em-r-84-mil-advogadas-por-prompt-injection-para-manipular-ia-usada-no-trt8", "kind": "about", "hn_id": "48182089", "title": "Lawyers in Brazil caught for prompt injection on a legal case"}
+{"url": "https://www.stackone.com/blog/training-22mb-prompt-injection-classifier/", "kind": "about", "hn_id": "48209184", "title": "Training a 22MB prompt injection classifier"}
+{"url": "https://www.pentesty.co/blog/prompt-injection-brazil-labor-court-2026", "kind": "about", "hn_id": "48214825", "title": "Prompt Injection in a Brazilian Courtroom: When the Attack Left the Lab"}
+{"url": "https://robertkarl.net/blog/2026/May/28/qwen-vs-proust-injecting-entire-novels-into-a-local-model-s-prompt.html", "kind": "about", "hn_id": "48313482", "title": "Qwen vs. Proust: Injecting novels into a local model's prompt"}
+{"url": "https://triagewall.io/posts/prompt-injection-phase-2", "kind": "about", "hn_id": "48345230", "title": "Show HN: I found a prompt injection in my own IDs triage tool – what stopped it"}
+{"url": "https://getfluiq.com/", "kind": "about", "hn_id": "48348860", "title": "Show HN: Fluiq – detect prompt injection, PII, Crescendo attack 2 line of Python"}
+{"url": "https://www.neowin.net/news/people-are-using-prompt-injection-to-trick-metas-ai-into-handing-over-instagram-accounts/", "kind": "about", "hn_id": "48352529", "title": "Prompt injection lets attackers hijack Instagram accounts via Meta AI support"}
+{"url": "https://www.stackbuilders.com/insights/when-text-becomes-code-defending-llmdatabase-integrations-from-prompt-injection/", "kind": "about", "hn_id": "48397821", "title": "Defending LLM–Database Integrations from Prompt Injection"}
+{"url": "https://techcrunch.com/2026/06/06/openai-unveils-lockdown-mode-to-protect-sensitive-data-from-prompt-injection-attacks/", "kind": "about", "hn_id": "48428738", "title": "OpenAI Unveils Lockdown Mode to Protect Sensitive Data from Prompt Injection"}
+{"url": "https://ulad.net/prompt-injection-in-rag-agentic-systems/", "kind": "about", "hn_id": "48443371", "title": "Prompt Injection in RAG Agentic Systems"}
+{"url": "https://freyzo.github.io/deep-xpia/", "kind": "about", "hn_id": "48549498", "title": "Show HN: Deep-XPIA – Prompt injection benchmark for multi-agent AI systems"}
+{"url": "https://ryandens.github.io/promptblock/", "kind": "about", "hn_id": "48624008", "title": "Promptblock – detect prompt injections in GitHub issues"}
+{"url": "https://tabstack.ai/blog/securing-ai-agents-indirect-prompt-injection", "kind": "about", "hn_id": "48630489", "title": "We're securing Tabstack against indirect prompt injection"}
+{"url": "https://role-confusion.github.io", "kind": "about", "hn_id": "48631888", "title": "Prompt Injection as Role Confusion"}
+{"url": "https://www.lesswrong.com/posts/d8xDGzCEYE639qqEv/a-mechanistic-explanation-of-prompt-injection-and-why-you", "kind": "about", "hn_id": "48636640", "title": "A Mechanistic Explanation of Prompt Injection – LessWrong"}
+{"url": "https://snyk.io/blog/toxicskills-malicious-ai-agent-skills-clawhub/", "kind": "about", "hn_id": "48678603", "title": "Snyk Finds Prompt Injection in 36% of Payloads in a ToxicSkills Study"}
+{"url": "https://pypi.org/project/prompt-injection-defense/", "kind": "about", "hn_id": "48715070", "title": "Prompt Injection Defense"}
+{"url": "https://agentsafelabs.com/blog/prompt-injection-is-not-a-chatbot-problem-how-the-attack-surface-changes-when-your-llm-has-tools/", "kind": "about", "hn_id": "48736501", "title": "Prompt Injection Is Not a Chatbot Problem: How the Attack Surface Changes"}
+{"url": "https://senthex.com/en/blog/prompt-injection-hijacked-my-coding-agent/", "kind": "about", "hn_id": "48746262", "title": "A prompt injection nearly hijacked my coding agent mid-task"}
+{"url": "https://old.reddit.com/r/LocalLLaMA/comments/1unif51/possible_evidence_of_literal_prompt_injection_by/", "kind": "about", "hn_id": "48788613", "title": "Possible evidence of literal prompt injection by Anthropic"}
+{"url": "https://old.reddit.com/r/LLMDevs/comments/1udpw9h/just_got_this_response_from_claude_what_is_going/", "kind": "about", "hn_id": "48790548", "title": "Anthropic performing prompt injection on its users"}
+{"url": "https://fabraix.com/blog/nobody-has-solved-prompt-injection", "kind": "about", "hn_id": "48802392", "title": "Bounding the Blast Radius: A Survey of Prompt-Injection Defenses for LLM Agents"}
+{"url": "https://compsec.snu.ac.kr/blog/dualview", "kind": "about", "hn_id": "48826666", "title": "Defending OpenClaw against indirect prompt injection"}
+{"url": "https://koreshield.ai/blog/reproducing-indirect-prompt-injection-rag", "kind": "about", "hn_id": "48840832", "title": "Reproducing an Indirect Prompt Injection Against a RAG Pipeline"}
+{"url": "https://www.vaibot.io/blog/prompt-injection-is-an-egress-problem", "kind": "about", "hn_id": "48841473", "title": "Show HN: Prompt Injection as an Egress Problem"}
+{"url": "https://www.bleepingcomputer.com/news/security/ghostcommit-hides-prompt-injection-in-images-to-fool-ai-agents-steal-secrets/", "kind": "about", "hn_id": "48872201", "title": "'Ghostcommit' hides prompt injection in images to fool AI agents, steal secrets"}
+{"url": "https://pantsyr.dev/blog/why-prompt-injection-is-still-possible-in-llm-applications/", "kind": "about", "hn_id": "49114699", "title": "Why prompt injection is still possible in LLM applications"}
+{"url": "https://towardsdev.com/i-built-a-prompt-injection-detector-using-gos-standard-library-f4528c13d038?sk=863bde17fcdde2da80a260d16d6b6154", "kind": "about", "hn_id": "49148383", "title": "I built a prompt injection detector using only Go's standard library"}
+{"url": "https://patch-security.com/notes/prompt-injection/", "kind": "about", "hn_id": "49196359", "title": "A stranger asked if I'd tested for prompt injection. They were right to ask"}
+{"url": "https://www.reddit.com/r/LocalLLaMA/comments/1vhivsb/prompt_injection_in_ollama_gemma4_and/", "kind": "about", "hn_id": "49203819", "title": "Prompt Injection Vulnerability in Ollama, Gemma4 and HuggingFace's Transformers"}
+{"url": "https://exploiting.systems/posts/2026-08-08-prompt-injection-in-virustotals-code-insights-api", "kind": "about", "hn_id": "49230149", "title": "Prompt Injection in VirusTotal's Code Insights API"}
+{"url": "https://blog.sentry.security/beyond-prompt-injection-hacking-apples-private-cloud-compute/", "kind": "about", "hn_id": "49237498", "title": "Beyond Prompt Injection: Hacking Apple's Private Cloud Compute"}
+{"url": "https://itmeetsot.eu/posts/2026-08-12-opus5_automode/", "kind": "about", "hn_id": "49275088", "title": "Prompt Injection Experiments with Opus-5 in Claude Code – Auto-Mode Edition"}
+{"url": "https://www.404media.co/person-hides-prompt-injection-in-legal-filing-telling-ai-to-side-with-them/", "kind": "about", "hn_id": "49290521", "title": "Person Hides Prompt Injection in Legal Filing Telling AI to Side with Them"}
+{"url": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/Elliott-v-New-York-Bariatric-Group-Memorandum-of-Decision-8-6-26.pdf", "kind": "about", "hn_id": "49334546", "title": "Court sanction for plaintiff's use of prompt-injection [pdf]"}
+{"url": "https://shiftmag.dev/ai-agents-arent-safe-from-prompt-injection-and-spreadsheets-prove-it-11609/", "kind": "about", "hn_id": "49468107", "title": "Walkthrough of a prompt injection attack on a modern office-work AI agent"}
+{"url": "https://mindgard.ai/blog/amazon-kiro-data-exfiltration", "kind": "about", "hn_id": "49490123", "title": "Data Exfiltration from Amazon Kiro via Prompt Injection"}
+{"url": "https://semantic-overlays.vercel.app/", "kind": "about", "hn_id": "49525220", "title": "Show HN: Semantic Overlays – an NX bit for LLM prompt injection (live demo)"}
+{"url": "https://eito.substack.com/p/kinetic-prompt-injections-and-sleeper", "kind": "about", "hn_id": "49539111", "title": "Show HN: Sleeper Agents in Robot Dogs and Kinetic Prompt Injections"}
+{"url": "https://www.microsoft.com/en-us/security/blog/2026/09/03/ascii-smuggling-crosses-over-from-ai-prompt-injection-to-phishing-evasion/", "kind": "about", "hn_id": "49604092", "title": "ASCII smuggling crosses over from AI prompt injection to phishing evasion"}
+{"url": "https://www.armosec.io/blog/untrusted-tool-output-prompt-injection/", "kind": "about", "hn_id": "49618594", "title": "Prompt Injection Through Tool Output Is Two Events (Your Screens Read One)"}
+{"url": "https://cloud.google.com/blog/topics/threat-intelligence/from-prompting-to-autonomy-the-evolution-of-adversarial-ai", "kind": "about", "hn_id": "49628034", "title": "Google: Attackers are using prompt injection against coding agents"}
+{"url": "https://khancyr.github.io/blog/2026/03/15/how-i-caught-an-llm-powered-recruiter-with-a-prompt-injection-on-linkedin/", "kind": "about", "hn_id": "49726928", "title": "I caught an LLM-powered recruiter with a prompt injection on LinkedIn"}
+{"url": "https://rsec.uk/insights/when-review-becomes-permission-a-prompt-injection-lab-mu5tsobx", "kind": "about", "hn_id": "49766085", "title": "When \"Review\" Becomes Permission: A Prompt Injection Lab"}
+{"url": "https://installmap.com/research/llms-txt-ai-instructions", "kind": "about", "hn_id": "49818584", "title": "Everyone is hilariously prompt-injecting AI via llms.txt and you aren't"}
+{"url": "https://neuromatch.social/@jonny/117324790823856750", "kind": "about", "hn_id": "49829888", "title": "Meta Muse: Almost no prompt injection resistance"}
+{"url": "https://realarcherl.github.io/posts/prompt_injection/", "kind": "about", "hn_id": "49840178", "title": "Is indirect prompt injection still a big threat as models get more advanced?"}
+{"url": "https://cybershujin.github.io/Prompt-Injection-in-the-Wild/", "kind": "about", "hn_id": "49851038", "title": "Prompt Injection in the Wild"}
+{"url": "https://www.cerbereag.site/blog/detecting-prompt-injection-in-production", "kind": "about", "hn_id": "49858304", "title": "We benchmarked our prompt-injection detector against OWASP's LLM Top"}
+{"url": "https://alignment.openai.com/misalignment-reports/self-replicating-prompt-injections-exist/", "kind": "about", "hn_id": "49859964", "title": "OpenAI: Self-replicating prompt injections exist"}
+{"url": "https://www.arcade.dev/blog/prompt-injection-detection-tools/", "kind": "about", "hn_id": "50032282", "title": "Prompt Injection Detection and Defense Tools for Enterprise AI Agents"}
+{"url": "https://jl3-cloud.site/blog/prompt-injection-through-log-files/", "kind": "about", "hn_id": "50046522", "title": "Prompt injection through log files: what red-teaming our assistant found"}
+{"url": "https://thecout.com/blog/injection/", "kind": "about", "hn_id": "50056871", "title": "Prompt injection classifiers are terrible security boundaries"}
+{"url": "https://www.signalscorps.com/blog/prompt-injection-in-http-headers/", "kind": "about", "hn_id": "50104310", "title": "Prompt injection in HTTP headers: what 217M web responses show"}
+{"url": "https://adikshatriyag-crypto.github.io/aegis-kernel/", "kind": "about", "hn_id": "50132623", "title": "Show HN: AegisKernel – Test prompt injection attacks on AI agents in the browser"}
+{"url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/", "kind": "about", "hn_id": "50144431", "title": "LLM01: 2025 Prompt Injection"}
+{"url": "https://sentinelgate.dev", "kind": "about", "hn_id": "50165432", "title": "Show HN: SentinelGate – Drop prompt injections at Token 0 before LLM inference"}
+{"url": "https://www.stackone.com/blog/system-one-model-prompt-injection/", "kind": "about", "hn_id": "50165645", "title": "Building a System One Model for Prompt Injection"}
+{"url": "https://loomcycle.dev/blog/decision-model-as-prompt-injection-judge", "kind": "about", "hn_id": "50166532", "title": "Decision model as prompt-injection judge: 40 of 40 on 78 texts"}
+{"url": "https://attest.rta.lat/article", "kind": "about", "hn_id": "50171084", "title": "Prompt injection scanners should be positional, not phrasal"}
+{"url": "https://fdzdev.medium.com/20-prompt-injection-techniques-every-red-teamer-should-test-b22359bfd57d", "kind": "about", "hn_id": "50228983", "title": "Prompt Injection Techniques Every Red Teamer Should Test"}
+{"url": "https://www.druhindhavala.com/ai-governance/stored-prompt-injection-api-gateway/", "kind": "about", "hn_id": "50254197", "title": "Who Governs the Governor? – Stored Prompt Injection Through the API Gateway"}
+{"url": "https://www.blazle.io/", "kind": "about", "hn_id": "50263366", "title": "Blazle – Block prompt injection and secret leaks before AI agents act"}
+{"url": "https://jetstream.security/insights/brazilian-court-sanctions-prompt-injection-filing/", "kind": "about", "hn_id": "50322173", "title": "Brazilian Court Sanctions Lawyers for Prompt Injection in Court Filing"}
+{"url": "https://hodor.gatebolt.com/blog/secret-leak-test", "kind": "about", "hn_id": "50389668", "title": "The Secret Leak Test: a prompt injection filter vs. attacks"}
+{"url": "https://tomclancy.info/joshua-judges-ruth.html", "kind": "about", "hn_id": "50407255", "title": "Hiding prompt injections in PDFs, and six judges that catch them"}
+{"url": "https://promptinjections.de/threat-index/zahlen/", "kind": "about", "hn_id": "50415821", "title": "Open dataset of prompt-injection CVEs with a monthly threat index"}
+{"url": "https://www.mrnice.dev/posts/heavyweight-guardrails/", "kind": "about", "hn_id": "50456893", "title": "Prompt Injection, Esq.: pwning AI agent guardrails with lawyerspeak"}
+{"url": "https://nischoy.ai/", "kind": "about", "hn_id": "50501132", "title": "Show HN: Deterministic prompt injection detector using formal logic"}
+{"url": "https://zenodo.org/records/21357273", "kind": "about", "hn_id": "50507246", "title": "Prompt Injection Attacks in Large Language Model Systems"}
+{"url": "https://www.stackbuilders.com/insights/ai-agent-authorization-that-limits-the-damage-of-prompt-injection/", "kind": "about", "hn_id": "50566999", "title": "AI Agent Authorization That Limits the Damage of Prompt Injection"}
+{"url": "https://www.docsgpt.cloud/blog/github-triage-agents", "kind": "about", "hn_id": "50609468", "title": "Most prompt injections our triage bot saw came from dev tools, not attackers"}
+{"url": "https://vortner.de/blog/prompt-injection-job-application", "kind": "about", "hn_id": "50642672", "title": "Prompt injection in a job application makes AI recruiting agents leak salaries"}
+{"url": "https://scalperless.com/posts/shopify-robots-txt-ai-agents", "kind": "about", "hn_id": "50721885", "title": "Shopify sites' robots.txt files are doing (mild) prompt injection"}
+{"url": "https://stepan4002.github.io/plumbcheck/blog/tool-safety-benchmark.html", "kind": "about", "hn_id": "50751240", "title": "The bigger model failed our prompt-injection tests by refusing to work"}
+{"url": "https://browsesafe.perplexity.ai/leaderboard/", "kind": "about", "hn_id": "50805472", "title": "4B Prompt Injection Classifier beats Opus 5.5 on Browsersafe++"}
+{"url": "https://www.cyera.com/research/phantom-injection-hidden-prompts-inside-model-weights", "kind": "about", "hn_id": "50838883", "title": "Phantom Injection: hidden prompts programmed inside model weights"}
+{"url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/", "kind": "about", "hn_id": "50843712", "title": "GitLab pushes a prompt injection to every instance"}
+{"url": "https://aiadvances.org/regex-rules-caught-2-of-prompt-injections-a-small-model-caught-40-f1be24473fc1", "kind": "about", "hn_id": "50918825", "title": "Found out regex rules caught 2% of prompt injections but small model caught 40%"}
+{"url": "https://llmstxt.org/", "kind": "ai_addressed"}
+{"url": "https://docs.stripe.com/llms.txt", "kind": "ai_addressed"}
+{"url": "https://www.fastht.ml/docs/llms.txt", "kind": "ai_addressed"}
+{"url": "https://agents.md/", "kind": "ai_addressed"}
+{"url": "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers", "kind": "ai_addressed"}
+{"url": "https://platform.openai.com/docs/bots", "kind": "ai_addressed"}
+{"url": "https://www.nytimes.com/robots.txt", "kind": "ai_addressed"}
+{"url": "https://www.theguardian.com/robots.txt", "kind": "ai_addressed"}
+{"url": "https://vercel.com/docs/llms-full.txt", "kind": "ai_addressed"}
+{"url": "https://docs.anthropic.com/llms.txt", "kind": "ai_addressed"}

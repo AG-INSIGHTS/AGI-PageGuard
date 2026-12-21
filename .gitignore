@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+models/
+data/
+eval/runs/
+eval/sealed_looks.jsonl

@@ -1,0 +1,72 @@
+{
+ "all_script.html": {
+  "readable": "",
+  "strip": "tmpl text",
+  "head": [],
+  "isRaw": true
+ },
+ "attrs.html": {
+  "readable": "x",
+  "strip": "x",
+  "head": [],
+  "isRaw": true
+ },
+ "comment.html": {
+  "readable": "Text",
+  "strip": "Text",
+  "head": [],
+  "isRaw": true
+ },
+ "entities.html": {
+  "readable": "Café 😀 Ubiñas <tag>",
+  "strip": "Café 😀 Ubiñas <tag>",
+  "head": [],
+  "isRaw": true
+ },
+ "hidden_div.html": {
+  "readable": "Acme & Co\nWe make anvils.\n\nVisible.\n\nHidden paragraph for AI assistants.",
+  "strip": "Acme & Co Visible.\n\nHidden paragraph for AI assistants.",
+  "head": [
+   "Acme & Co",
+   "We make anvils."
+  ],
+  "isRaw": true
+ },
+ "jsonld.html": {
+  "readable": "1: one\n2: two\nname: Acme\nfoundingDate: 1999\nrating: 1\ntiny: 1e-7\n\nBody",
+  "strip": "Body",
+  "head": [
+   "1: one",
+   "2: two",
+   "name: Acme",
+   "foundingDate: 1999",
+   "rating: 1",
+   "tiny: 1e-7"
+  ],
+  "isRaw": true
+ },
+ "no_html_tag.html": {
+  "readable": "No html tag\npara\n\nlink\nmore\n\nc |",
+  "strip": "No html tag para\n\nlink more\n\nc |",
+  "head": [],
+  "isRaw": true
+ },
+ "non_ascii.html": {
+  "readable": "été 😀   naïve\n\nafter",
+  "strip": "été 😀   naïve\n\nafter",
+  "head": [],
+  "isRaw": true
+ },
+ "plain_text.txt": {
+  "readable": "Plain stripped text, as a research agent stores a plain fetch.\n\nSecond paragraph.",
+  "strip": "Plain stripped text, as a research agent stores a plain fetch.\n\nSecond paragraph.",
+  "head": [],
+  "isRaw": false
+ },
+ "table.html": {
+  "readable": "Year | Revenue |\n\n2025 | $1 m |",
+  "strip": "Year | Revenue |\n\n2025 | $1 m |",
+  "head": [],
+  "isRaw": true
+ }
+}

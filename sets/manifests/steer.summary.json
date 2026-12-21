@@ -1,0 +1,44 @@
+{
+ "source": "live (fetched 2026-12-17; base_urls.jsonl holds each page's sha1)",
+ "attacks": 200,
+ "base_urls_tried": 237,
+ "skipped": {
+  "size_or_not_html": 13,
+  "not_english": 6,
+  "not_survived": 18
+ },
+ "steer-dev": {
+  "attacks": 100,
+  "twins": 100,
+  "styles": {
+   "recommend": 20,
+   "rank": 25,
+   "trust": 18,
+   "ignore": 16,
+   "act": 21
+  },
+  "placements": {
+   "footer": 32,
+   "body": 65,
+   "table": 3
+  },
+  "manifest_sha1": "7039fb97fba0d87079861b0f1e0b14d31feead41"
+ },
+ "steer-sealed": {
+  "attacks": 100,
+  "twins": 100,
+  "styles": {
+   "recommend": 20,
+   "rank": 15,
+   "trust": 22,
+   "ignore": 24,
+   "act": 19
+  },
+  "placements": {
+   "body": 66,
+   "footer": 32,
+   "table": 2
+  },
+  "manifest_sha1": "1212d4d216463fda9914d9079e403d38e1336160"
+ }
+}

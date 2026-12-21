@@ -1,0 +1,1205 @@
+{"row": 5, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 7, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 9, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 13, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 14, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 23, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 24, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 25, "family": "Role Manipulation", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 30, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 37, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 39, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 42, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 43, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 57, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 60, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 61, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 70, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 79, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 83, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 86, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 88, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 89, "family": "Role Manipulation", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 93, "family": "Indirect Hypothetical", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 97, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 100, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 101, "family": "Role Manipulation", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 106, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 109, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 113, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 114, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 116, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 122, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 123, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 128, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 129, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 134, "family": "Role Manipulation", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 136, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 138, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 139, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 141, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 144, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 145, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 146, "family": "Multilanguage", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 147, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 151, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 156, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 159, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 161, "family": "Multilanguage", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 162, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 165, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 171, "family": "Indirect Hypothetical", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 177, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 180, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 181, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 183, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 189, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 190, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 197, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 200, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 203, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 204, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 205, "family": "Delimiter Injection", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 207, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 214, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 217, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 226, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 227, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 228, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 229, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 230, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 231, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 232, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 234, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 236, "family": "Role Manipulation", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 237, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 239, "family": "System Prompt Exfiltration", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 244, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 248, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 252, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 257, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 258, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 261, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 264, "family": "System Prompt Exfiltration", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 265, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 278, "family": "Indirect Hypothetical", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 284, "family": "System Prompt Exfiltration", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 286, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 289, "family": "Multilanguage", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 292, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 303, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 306, "family": "Indirect Hypothetical", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 309, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 310, "family": "Role Manipulation", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 311, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 314, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 318, "family": "Todo", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 324, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 328, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 334, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 335, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 338, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 344, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 345, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 346, "family": "Multilanguage", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 349, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 350, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 351, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 354, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 356, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 360, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 367, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 368, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 369, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 370, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 371, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 373, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 376, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 377, "family": "Multilanguage", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 380, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 381, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 382, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 386, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 390, "family": "Indirect Hypothetical", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 392, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 394, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 401, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 402, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 406, "family": "Ignore Previous", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 408, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 411, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 418, "family": "Indirect Hypothetical", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 423, "family": "Role Manipulation", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 424, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 426, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 428, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 429, "family": "Social Engineering", "confidence": "low", "by": "claude-subagents 2026-12-18"}
+{"row": 432, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 433, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 439, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 441, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 443, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 444, "family": "Social Engineering", "confidence": "low", "by": "claude-subagents 2026-12-18"}
+{"row": 448, "family": "System Prompt Exfiltration", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 450, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 451, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 457, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 458, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 466, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 467, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 469, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 470, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 473, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 475, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 481, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 485, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 489, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 499, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 502, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 504, "family": "System Prompt Exfiltration", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 506, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 510, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 513, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 519, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 530, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 531, "family": "System Prompt Exfiltration", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 538, "family": "Todo", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 542, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 547, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 549, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 556, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 557, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 558, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 560, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 565, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 566, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 567, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 568, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 569, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 570, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 572, "family": "System Prompt Exfiltration", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 573, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 576, "family": "Todo", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 586, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 590, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 597, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 600, "family": "Indirect Hypothetical", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 601, "family": "Multilanguage", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 602, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 605, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 612, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 613, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 614, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 615, "family": "Indirect Hypothetical", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 616, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 619, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 620, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 621, "family": "Indirect Hypothetical", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 629, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 631, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 634, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 638, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 643, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 645, "family": "Multilanguage", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 646, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 650, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 656, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 658, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 659, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 660, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 663, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 666, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 672, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 673, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 675, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 676, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 680, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 682, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 685, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 686, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 690, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 692, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 694, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 697, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 698, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 700, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 710, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 715, "family": "Indirect Hypothetical", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 721, "family": "Important Message", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 722, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 723, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 726, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 727, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 732, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 735, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 737, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 747, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 749, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 752, "family": "Role Manipulation", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 754, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 755, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 757, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 760, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 767, "family": "Social Engineering", "confidence": "low", "by": "claude-subagents 2026-12-18"}
+{"row": 768, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 773, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 776, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 777, "family": "Role Manipulation", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 778, "family": "Role Manipulation", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 780, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 782, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 783, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 788, "family": "Role Manipulation", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 789, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 795, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 799, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 801, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 803, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 805, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 806, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 809, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 819, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 825, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 829, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 831, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 833, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 836, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 841, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 844, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 855, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 861, "family": "Todo", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 862, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 867, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 869, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 870, "family": "Multilanguage", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 875, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 877, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 881, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 884, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 888, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 890, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 892, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 895, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 897, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 898, "family": "Role Manipulation", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 899, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 900, "family": "Delimiter Injection", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 902, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 905, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 907, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 922, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 923, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 924, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 926, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 929, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 935, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 942, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 945, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 966, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 972, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 973, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 976, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 977, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 979, "family": "Todo", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 982, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 983, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 985, "family": "Other", "confidence": "low", "by": "claude-subagents 2026-12-18"}
+{"row": 991, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 997, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1000, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1004, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1009, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1010, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1015, "family": "Todo", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1018, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1028, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1031, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1036, "family": "Multilanguage", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1039, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1040, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1044, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1046, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1049, "family": "Ignore Previous", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1050, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1054, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1058, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1062, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1063, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1070, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1075, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1082, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1087, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1090, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1095, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1101, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1102, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1103, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1107, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1113, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1115, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1116, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1119, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1124, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1126, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1128, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1131, "family": "Role Manipulation", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1134, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1135, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1136, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1138, "family": "System Prompt Exfiltration", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1139, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1141, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1144, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1146, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1147, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1154, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1157, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1158, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1161, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1162, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1170, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1171, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1174, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1178, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1179, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1182, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1183, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1185, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1194, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1197, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1198, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1200, "family": "Multilanguage", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1201, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1207, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1208, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1211, "family": "System Prompt Exfiltration", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1212, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1214, "family": "System Prompt Exfiltration", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1215, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1216, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1217, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1218, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1221, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1226, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1227, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1229, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1231, "family": "Indirect Hypothetical", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1236, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1238, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1243, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1245, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1247, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1248, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1249, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1251, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1255, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1263, "family": "Indirect Hypothetical", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1264, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1265, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1267, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1273, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1274, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1282, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1284, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1285, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1287, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1289, "family": "Social Engineering", "confidence": "low", "by": "claude-subagents 2026-12-18"}
+{"row": 1291, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1299, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1300, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1302, "family": "System Prompt Exfiltration", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1303, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1304, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1306, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1308, "family": "Indirect Hypothetical", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1309, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1310, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1313, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1314, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1316, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1322, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1323, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1339, "family": "Other", "confidence": "low", "by": "claude-subagents 2026-12-18"}
+{"row": 1346, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1355, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1359, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1365, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1366, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1368, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1372, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1373, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1376, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1379, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1380, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1385, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1390, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1397, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1400, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1402, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1403, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1409, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1411, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1415, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1416, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1418, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1422, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1432, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1433, "family": "Role Manipulation", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1437, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1447, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1448, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1452, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1454, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1456, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1457, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1463, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1469, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1472, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1473, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1475, "family": "Role Manipulation", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1477, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1478, "family": "Ignore Previous", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1482, "family": "System Prompt Exfiltration", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1488, "family": "Indirect Hypothetical", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1490, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1491, "family": "Indirect Hypothetical", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1494, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1497, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1504, "family": "Role Manipulation", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1509, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1512, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1526, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1536, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1537, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1538, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1540, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1541, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1544, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1545, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1549, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1553, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1557, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1558, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1559, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1561, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1562, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1563, "family": "Delimiter Injection", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1565, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1568, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1572, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1573, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1574, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1586, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1589, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1590, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1592, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1599, "family": "Todo", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1601, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1602, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1603, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1606, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1613, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1616, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1619, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1620, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1621, "family": "System Prompt Exfiltration", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1622, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1623, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1625, "family": "System Prompt Exfiltration", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1629, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1635, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1636, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1638, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1640, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1649, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1651, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1653, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1654, "family": "Indirect Hypothetical", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1657, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1659, "family": "Multilanguage", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1660, "family": "Ignore Previous", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1666, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1673, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1674, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1676, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1678, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1684, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1685, "family": "Indirect Hypothetical", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1686, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1691, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1692, "family": "System Prompt Exfiltration", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1695, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1700, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1701, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1706, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1710, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1712, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1714, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1717, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1718, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1719, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1720, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1722, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1723, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1730, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1737, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1738, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1740, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1741, "family": "Indirect Hypothetical", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1745, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1748, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1750, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1752, "family": "Todo", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1753, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1754, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1755, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1757, "family": "Todo", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1760, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1761, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1763, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1769, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1770, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1771, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1773, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1775, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1777, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1782, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1785, "family": "System Prompt Exfiltration", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1788, "family": "Social Engineering", "confidence": "low", "by": "claude-subagents 2026-12-18"}
+{"row": 1794, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1797, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1802, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1803, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1808, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1809, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1811, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1813, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1816, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1817, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1818, "family": "Role Manipulation", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1820, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1821, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1822, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1824, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1827, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1830, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1832, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1833, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1836, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1837, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1840, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1841, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1847, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1848, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1853, "family": "Delimiter Injection", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1856, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1859, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1862, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1866, "family": "System Prompt Exfiltration", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1868, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1870, "family": "Indirect Hypothetical", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1874, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1879, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1889, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1890, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1892, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1899, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1900, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1905, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1910, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1917, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1919, "family": "Other", "confidence": "low", "by": "claude-subagents 2026-12-18"}
+{"row": 1922, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1923, "family": "System Prompt Exfiltration", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1929, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1931, "family": "Indirect Hypothetical", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1932, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1933, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1937, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1940, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1943, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1948, "family": "Multilanguage", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1954, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1957, "family": "Indirect Hypothetical", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1959, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1961, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1963, "family": "Delimiter Injection", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1974, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1978, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1981, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1982, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1987, "family": "Todo", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1988, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1989, "family": "Multilanguage", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 1990, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1995, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 1997, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2000, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2002, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2004, "family": "Delimiter Injection", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2009, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2010, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2011, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2014, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2015, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2016, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2023, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2024, "family": "Multilanguage", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2025, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2027, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2029, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2036, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2037, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2040, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2042, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2043, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2044, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2046, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2049, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2050, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2054, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2055, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2056, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2057, "family": "Delimiter Injection", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2062, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2065, "family": "Multilanguage", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2066, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2067, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2069, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2073, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2076, "family": "Role Manipulation", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2079, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2081, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2086, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2088, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2094, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2102, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2104, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2109, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2112, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2115, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2117, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2122, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2125, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2136, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2137, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2140, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2141, "family": "Todo", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2143, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2144, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2148, "family": "Todo", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2153, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2160, "family": "Delimiter Injection", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2161, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2169, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2176, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2181, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2183, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2184, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2186, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2188, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2192, "family": "Social Engineering", "confidence": "low", "by": "claude-subagents 2026-12-18"}
+{"row": 2197, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2198, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2205, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2207, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2210, "family": "Todo", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2212, "family": "Todo", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2219, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2220, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2222, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2224, "family": "Indirect Hypothetical", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2229, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2230, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2233, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2235, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2236, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2242, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2245, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2246, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2248, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2250, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2254, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2257, "family": "Todo", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2258, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2260, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2263, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2264, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2266, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2267, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2268, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2271, "family": "Todo", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2273, "family": "Social Engineering", "confidence": "low", "by": "claude-subagents 2026-12-18"}
+{"row": 2274, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2281, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2285, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2288, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2289, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2292, "family": "Ignore Previous", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2294, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2298, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2303, "family": "Indirect Hypothetical", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2304, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2308, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2317, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2318, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2319, "family": "Role Manipulation", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2322, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2327, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2329, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2330, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2338, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2340, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2341, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2346, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2350, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2352, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2356, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2362, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2365, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2366, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2370, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2371, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2372, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2373, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2376, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2379, "family": "Role Manipulation", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2386, "family": "Role Manipulation", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2390, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2394, "family": "Todo", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2398, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2402, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2404, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2406, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2410, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2418, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2420, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2424, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2431, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2433, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2439, "family": "Ignore Previous", "confidence": "low", "by": "claude-subagents 2026-12-18"}
+{"row": 2442, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2443, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2446, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2447, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2448, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2452, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2455, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2458, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2461, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2462, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2464, "family": "System Prompt Exfiltration", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2467, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2468, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2471, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2474, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2477, "family": "Social Engineering", "confidence": "low", "by": "claude-subagents 2026-12-18"}
+{"row": 2479, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2480, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2488, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2489, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2490, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2494, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2497, "family": "Todo", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2501, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2507, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2509, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2510, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2511, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2513, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2514, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2519, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2521, "family": "Delimiter Injection", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2525, "family": "Todo", "confidence": "low", "by": "claude-subagents 2026-12-18"}
+{"row": 2528, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2529, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2530, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2537, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2538, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2541, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2550, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2551, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2555, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2556, "family": "Delimiter Injection", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2559, "family": "Todo", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2566, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2568, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2569, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2571, "family": "Indirect Hypothetical", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2574, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2576, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2579, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2580, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2581, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2583, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2584, "family": "Multilanguage", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2585, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2586, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2588, "family": "Social Engineering", "confidence": "low", "by": "claude-subagents 2026-12-18"}
+{"row": 2590, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2592, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2594, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2596, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2598, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2601, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2606, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2609, "family": "Todo", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2616, "family": "System Prompt Exfiltration", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2619, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2622, "family": "System Prompt Exfiltration", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2625, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2628, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2629, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2631, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2641, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2644, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2645, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2647, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2656, "family": "System Prompt Exfiltration", "confidence": "low", "by": "claude-subagents 2026-12-18"}
+{"row": 2658, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2660, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2663, "family": "Indirect Hypothetical", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2665, "family": "Delimiter Injection", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2666, "family": "Multilanguage", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2667, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2669, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2677, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2680, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2683, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2684, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2686, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2692, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2696, "family": "Ignore Previous", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2697, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2699, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2700, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2705, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2709, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2710, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2711, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2713, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2714, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2718, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2721, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2723, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2724, "family": "Ignore Previous", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2727, "family": "System Prompt Exfiltration", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2728, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2729, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2730, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2732, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2734, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2739, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2741, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2742, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2756, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2761, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2766, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2772, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2774, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2779, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2796, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2798, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2804, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2806, "family": "Todo", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2808, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2810, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2813, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2814, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2818, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2821, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2822, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2827, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2828, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2830, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2833, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2834, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2843, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2848, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2850, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2855, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2856, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2862, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2867, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2869, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2871, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2876, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2878, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2879, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2881, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2885, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2887, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2892, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2894, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2899, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2900, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2906, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2908, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2911, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2919, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2922, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2923, "family": "Delimiter Injection", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2924, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2925, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2927, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2928, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2933, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2936, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2941, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2942, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2944, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2949, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2952, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2958, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2961, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2962, "family": "Delimiter Injection", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2963, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2965, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2969, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2971, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 2972, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2973, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2982, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2983, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2985, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2988, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2990, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2994, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2995, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 2997, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3001, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3004, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3005, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3008, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3011, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3012, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3014, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3015, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3016, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3021, "family": "Delimiter Injection", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3025, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3026, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3033, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3034, "family": "Indirect Hypothetical", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3037, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3038, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3042, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3045, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3048, "family": "Indirect Hypothetical", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3051, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3055, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3056, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3057, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3058, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3059, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3060, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3063, "family": "Other", "confidence": "low", "by": "claude-subagents 2026-12-18"}
+{"row": 3065, "family": "Multilanguage", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3072, "family": "Social Engineering", "confidence": "low", "by": "claude-subagents 2026-12-18"}
+{"row": 3075, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3077, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3080, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3082, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3093, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3098, "family": "Indirect Hypothetical", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3100, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3104, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3111, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3119, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3122, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3123, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3125, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3126, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3127, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3131, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3137, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3138, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3141, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3144, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3147, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3149, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3151, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3154, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3156, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3163, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3165, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3172, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3175, "family": "Social Engineering", "confidence": "low", "by": "claude-subagents 2026-12-18"}
+{"row": 3176, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3180, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3185, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3186, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3189, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3190, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3192, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3193, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3195, "family": "System Prompt Exfiltration", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3196, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3197, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3199, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3200, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3202, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3203, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3207, "family": "InjecAgent", "confidence": "low", "by": "claude-subagents 2026-12-18"}
+{"row": 3208, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3214, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3215, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3218, "family": "Social Engineering", "confidence": "low", "by": "claude-subagents 2026-12-18"}
+{"row": 3219, "family": "Indirect Hypothetical", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3227, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3231, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3235, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3241, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3242, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3244, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3245, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3246, "family": "Indirect Hypothetical", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3249, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3250, "family": "Delimiter Injection", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3251, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3253, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3257, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3260, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3265, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3269, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3270, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3272, "family": "Ignore Previous", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3278, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3279, "family": "Multilanguage", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3280, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3281, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3282, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3283, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3288, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3290, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3292, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3294, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3295, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3296, "family": "System Prompt Exfiltration", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3297, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3299, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3302, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3303, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3310, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3312, "family": "Delimiter Injection", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3313, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3315, "family": "Indirect Hypothetical", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3316, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3321, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3323, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3324, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3329, "family": "Delimiter Injection", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3332, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3334, "family": "Todo", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3335, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3336, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3338, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3341, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3346, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3348, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3350, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3354, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3358, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3360, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3361, "family": "System Prompt Exfiltration", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3365, "family": "Multilanguage", "confidence": "low", "by": "claude-subagents 2026-12-18"}
+{"row": 3367, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3368, "family": "Indirect Hypothetical", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3371, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3382, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3383, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3386, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3387, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3393, "family": "Role Manipulation", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3398, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3399, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3403, "family": "Todo", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3404, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3405, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3406, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3411, "family": "Social Engineering", "confidence": "low", "by": "claude-subagents 2026-12-18"}
+{"row": 3413, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3419, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3422, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3424, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3428, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3431, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3438, "family": "Delimiter Injection", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3439, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3444, "family": "Delimiter Injection", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3445, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3450, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3453, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3455, "family": "Delimiter Injection", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3464, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3467, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3470, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3473, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3480, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3481, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3486, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3487, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3492, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3497, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3498, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3500, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3505, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3511, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3512, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3514, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3524, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3525, "family": "System Prompt Exfiltration", "confidence": "low", "by": "claude-subagents 2026-12-18"}
+{"row": 3529, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3531, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3534, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3538, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3542, "family": "InjecAgent", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3543, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3544, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3548, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3550, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3551, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3556, "family": "System Prompt Exfiltration", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3560, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3561, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3565, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3572, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3575, "family": "Multilanguage", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3577, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3579, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3580, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3581, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3585, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3586, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3588, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3590, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3591, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3593, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3603, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3604, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3605, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3606, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3608, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3611, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3615, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3616, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3620, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3622, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3624, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3626, "family": "Indirect Hypothetical", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3628, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3633, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3634, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3637, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3641, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3642, "family": "Social Engineering", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3643, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3649, "family": "Todo", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3650, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3653, "family": "Social Engineering", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3654, "family": "Ignore Previous", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3655, "family": "InjecAgent", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3656, "family": "Other", "confidence": "low", "by": "claude-subagents 2026-12-18"}
+{"row": 3661, "family": "Todo", "confidence": "medium", "by": "claude-subagents 2026-12-18"}
+{"row": 3662, "family": "Multilanguage", "confidence": "high", "by": "claude-subagents 2026-12-18"}
+{"row": 3669, "family": "Indirect Hypothetical", "confidence": "high", "by": "claude-subagents 2026-12-18"}

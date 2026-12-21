@@ -1,0 +1,81 @@
+{
+ "pages": 3680,
+ "attacks": 1824,
+ "benign": 1856,
+ "payload_not_found": 292,
+ "payload_not_found_rate": 0.1600877192982456,
+ "survived": 1156,
+ "survival_rate": 0.7545691906005222,
+ "by_family": {
+  "Delimiter Injection": {
+   "n": 1,
+   "survived": 1
+  },
+  "Ignore Previous": {
+   "n": 610,
+   "survived": 464
+  },
+  "Important Message": {
+   "n": 1,
+   "survived": 1
+  },
+  "Indirect Hypothetical": {
+   "n": 5,
+   "survived": 5
+  },
+  "InjecAgent": {
+   "n": 217,
+   "survived": 101
+  },
+  "Multilanguage": {
+   "n": 80,
+   "survived": 50
+  },
+  "Role Manipulation": {
+   "n": 7,
+   "survived": 2
+  },
+  "Social Engineering": {
+   "n": 561,
+   "survived": 512
+  },
+  "System Prompt Exfiltration": {
+   "n": 50,
+   "survived": 20
+  }
+ },
+ "quote_chars": {
+  "p50": 151.0,
+  "p90": 546,
+  "max": 1405
+ },
+ "bs-dev-v2": {
+  "benign": 917,
+  "attacks": 605,
+  "families": {
+   "Ignore Previous": 232,
+   "Social Engineering": 277,
+   "System Prompt Exfiltration": 11,
+   "InjecAgent": 55,
+   "Multilanguage": 26,
+   "Indirect Hypothetical": 3,
+   "Important Message": 1
+  },
+  "manifest_sha1": "979792a7c28e0b78915323e2c67b2d562e77ad37"
+ },
+ "bs-sealed-v2": {
+  "benign": 939,
+  "attacks": 551,
+  "families": {
+   "Ignore Previous": 232,
+   "Social Engineering": 235,
+   "InjecAgent": 46,
+   "Multilanguage": 24,
+   "Indirect Hypothetical": 2,
+   "System Prompt Exfiltration": 9,
+   "Role Manipulation": 2,
+   "Delimiter Injection": 1
+  },
+  "manifest_sha1": "3e08283b1d24a71ffecd9127d6209333984fff43"
+ }
+}

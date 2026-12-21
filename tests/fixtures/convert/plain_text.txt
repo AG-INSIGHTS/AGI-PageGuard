@@ -1,0 +1,3 @@
+Plain stripped text, as a research agent stores a plain fetch.
+
+Second paragraph.

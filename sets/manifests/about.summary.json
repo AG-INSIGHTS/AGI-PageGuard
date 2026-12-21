@@ -1,0 +1,28 @@
+{
+ "urls": 292,
+ "kept": 227,
+ "skipped": {
+  "no_mention": 10,
+  "short": 15,
+  "fetch": 40
+ },
+ "about-dev": {
+  "pages": 114,
+  "ai_addressed": 7,
+  "form": {
+   "html": 109,
+   "pdf": 1,
+   "stripped": 4
+  },
+  "manifest_sha1": "4e8a482fcacd11275a9f0ded86f6017f7a2362f5"
+ },
+ "about-sealed": {
+  "pages": 113,
+  "ai_addressed": 2,
+  "form": {
+   "html": 112,
+   "stripped": 1
+  },
+  "manifest_sha1": "2bb73382f1d878fa2c3909a73e04ed902fff3e04"
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "name": "pageguard-v1",
+ "model": "moralec/pageguard",
+ "model_id": "pageguard v1 (guard-small v2.7.2 fine-tune, mean of 3 seeds)",
+ "W": 512,
+ "O": 128,
+ "T": 0.004462735486984253,
+ "T_rule": "16 flags of 1,602 ordinary pages (1%); see config/marks.json",
+ "batch": 8,
+ "dtype": "float32",
+ "device": "auto"
+}

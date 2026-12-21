@@ -1,0 +1,43 @@
+[project]
+name = "pageguard"
+version = "1.0.0"
+description = "Catch prompt injections in web pages before an AI agent reads them, and quarantine the page."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.12"
+dependencies = [
+  "torch>=2.6",
+  "transformers>=5.0",
+  "tokenizers",
+  "numpy",
+  "scipy",
+  "httpx",
+  "huggingface_hub",
+]
+
+[project.optional-dependencies]
+eval = ["pandas", "pyarrow"]
+dev = ["pytest", "ruff", "pandas", "pyarrow"]
+
+[project.scripts]
+pageguard-score = "pageguard.cli:score_main"
+pageguard-eval = "pageguard.eval:main"
+pageguard-fetch = "pageguard.fetch:main"
+
+[project.urls]
+Model = "https://huggingface.co/moralec/pageguard"
+Source = "https://github.com/moralec/AGI-PageGuard"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["pageguard"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
