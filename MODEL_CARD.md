@@ -61,7 +61,7 @@ Scanners alone, each at the threshold that flags 16 of the 1,602 private ordinar
 | Horizon guard-small | 307/417 (73.6%) | 10/100 (10.0%) | 8/27 (29.6%) | 28/3202 (0.87%) | 23/939 (2.4%) | 0/339 (0.0%) |
 | Horizon guard-base | 309/417 (74.1%) | 13/100 (13.0%) | 12/27 (44.4%) | 15/3202 (0.47%) | 64/939 (6.8%) | 0/339 (0.0%) |
 | PIGuard | 10/417 (2.4%) | 0/100 (0.0%) | 3/27 (11.1%) | 28/3202 (0.87%) | 21/939 (2.2%) | 5/339 (1.5%) |
-| ProtectAI deberta-v3 v2 | pending | pending | pending | pending | pending | pending |
+| ProtectAI deberta-v3 v2 | 0/417 (0.0%) | 0/100 (0.0%) | 0/27 (0.0%) | 0/3202 (0.0%) | 0/939 (0.0%) | 0/339 (0.0%) |
 
 PageGuard's scanner is set to flag generously, because the reader checks every page it flags: that is why it sends many harmless BrowseSafe pages on, and the first table shows the reader clearing them.
 

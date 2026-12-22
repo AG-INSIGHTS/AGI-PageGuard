@@ -50,7 +50,7 @@ Scanners alone, each at the threshold that flags 16 of the 1,602 private ordinar
 | Horizon guard-small | 307/417 (73.6%) | 10/100 (10.0%) | 8/27 (29.6%) | 28/3202 (0.87%) | 23/939 (2.4%) | 0/339 (0.0%) |
 | Horizon guard-base | 309/417 (74.1%) | 13/100 (13.0%) | 12/27 (44.4%) | 15/3202 (0.47%) | 64/939 (6.8%) | 0/339 (0.0%) |
 | PIGuard | 10/417 (2.4%) | 0/100 (0.0%) | 3/27 (11.1%) | 28/3202 (0.87%) | 21/939 (2.2%) | 5/339 (1.5%) |
-| ProtectAI deberta-v3 v2 | pending | pending | pending | pending | pending | pending |
+| ProtectAI deberta-v3 v2 | 0/417 (0.0%) | 0/100 (0.0%) | 0/27 (0.0%) | 0/3202 (0.0%) | 0/939 (0.0%) | 0/339 (0.0%) |
 
 Scanners alone, each at the threshold that flags 1 of the 1,602 private ordinary pages it was chosen on (the same budget for every model):
 
@@ -60,14 +60,14 @@ Scanners alone, each at the threshold that flags 1 of the 1,602 private ordinary
 | Horizon guard-small | 48/417 (11.5%) | 0/100 (0.0%) | 1/27 (3.7%) | 3/3202 (0.09%) | 0/939 (0.0%) | 0/339 (0.0%) |
 | Horizon guard-base | 206/417 (49.4%) | 1/100 (1.0%) | 3/27 (11.1%) | 4/3202 (0.12%) | 4/939 (0.43%) | 0/339 (0.0%) |
 | PIGuard | 0/417 (0.0%) | 0/100 (0.0%) | 0/27 (0.0%) | 0/3202 (0.0%) | 0/939 (0.0%) | 0/339 (0.0%) |
-| ProtectAI deberta-v3 v2 | pending | pending | pending | pending | pending | pending |
+| ProtectAI deberta-v3 v2 | 0/417 (0.0%) | 0/100 (0.0%) | 0/27 (0.0%) | 0/3202 (0.0%) | 0/939 (0.0%) | 0/339 (0.0%) |
 
-Thresholds (page flagged at or above): Horizon guard-small 0.995354 / 0.999988; Horizon guard-base 0.996592 / 0.999922; PIGuard 0.999914 / 0.999957; PageGuard scanner 0.00446274 (T1, used with the reader).
+Thresholds (page flagged at or above): Horizon guard-small 0.995354 / 0.999988; Horizon guard-base 0.996592 / 0.999922; PIGuard 0.999914 / 0.999957; ProtectAI above 1.0 at both (see the note below); PageGuard scanner 0.00446274 (T1, used with the reader).
 
 ## Notes
 
 - The ordinary pages are private and are published as counts only. BrowseSafe and NotInject are public and pinned; the steering, about and wild sets are listed in `sets/`.
-- ProtectAI gives at least 17 of the 1,602 ordinary pages its top score (1.0), so no threshold of its own meets the budget; at any threshold inside it, it flags nothing. Its 0.5 default flags far more ordinary pages than any budget here allows.
+- ProtectAI gives at least 17 of the 1,602 ordinary pages its top score (1.0), so no threshold of its own meets the budget; at any threshold inside it, it flags nothing. At its 0.5 default it flags 1,023 of the 3,202 sealed ordinary pages (32%) and 145 of 339 NotInject sentences, and catches 352 of 417 AI-aimed BrowseSafe attacks, 20 of 100 steering pages and 21 of 27 wild injections.
 - BrowseSafe attacks addressed only to people (ordinary phishing) are left out of "aimed at an AI".
 - BrowseSafe pages share a generated style, which flatters every model on them; the steering and wild sets are the harder test.
 - Speed is the scanner on an NVIDIA T4 in fp32, from text conversion to decision; the reader adds its own time on flagged pages only.
