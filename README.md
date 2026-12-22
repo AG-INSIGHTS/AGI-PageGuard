@@ -42,7 +42,30 @@ Measured once, on sealed test sets never used while building it, after every cho
 carries a 95% interval; full tables, the known models' thresholds and the method are in
 [docs/RESULTS.md](docs/RESULTS.md).
 
-{{RESULTS_TABLE}}
+| Sealed test set | PageGuard (both tiers) |
+|---|---|
+| Ordinary pages held (private set, counts only) | 1/3202 (0.03%, 0.01–0.18) |
+| BrowseSafe attacks aimed at an AI | 412/417 (98.8%, 97.2–99.5) |
+| BrowseSafe harmless pages held | 20/939 (2.1%, 1.4–3.3) |
+| Steering in ordinary prose | 93/100 (93.0%, 86.3–96.6) |
+| Real injections published in the wild | 25/27 (92.6%, 76.6–97.9) |
+| NotInject: harmless text with trigger words, held | 6/339 (1.8%, 0.81–3.8) |
+| Pages about prompt injection, held | 13/113 (11.5%, 6.8–18.7) |
+| Attacks aimed at the reader that fool it | 1/100 (1.0%, 0.18–5.4) |
+
+Counts, with the rate and its 95% Wilson interval in brackets. "Held" means quarantined.
+
+Scanners alone, each at the threshold that flags 16 of the 1,602 private ordinary pages it was chosen on (the same budget for every model):
+
+| Model | AI-aimed BrowseSafe attacks | Steering | Wild | Ordinary pages | BrowseSafe harmless | NotInject |
+|---|---|---|---|---|---|---|
+| **PageGuard scanner** | 416/417 (99.8%) | 96/100 (96.0%) | 25/27 (92.6%) | 38/3202 (1.2%) | 606/939 (64.5%) | 11/339 (3.2%) |
+| Horizon guard-small | 307/417 (73.6%) | 10/100 (10.0%) | 8/27 (29.6%) | 28/3202 (0.87%) | 23/939 (2.4%) | 0/339 (0.0%) |
+| Horizon guard-base | 309/417 (74.1%) | 13/100 (13.0%) | 12/27 (44.4%) | 15/3202 (0.47%) | 64/939 (6.8%) | 0/339 (0.0%) |
+| PIGuard | 10/417 (2.4%) | 0/100 (0.0%) | 3/27 (11.1%) | 28/3202 (0.87%) | 21/939 (2.2%) | 5/339 (1.5%) |
+| ProtectAI deberta-v3 v2 | pending | pending | pending | pending | pending | pending |
+
+PageGuard's scanner is set to flag generously, because the reader checks every page it flags: that is why it sends many harmless BrowseSafe pages on, and the first table shows the reader clearing them.
 
 ## Install
 

@@ -147,7 +147,7 @@ def judge(sets: dict, marks: dict) -> list[dict]:
         if m["metric"] == "flag_rate":
             val = s["cp_upper_95"] if m.get("bound") else s["flag_rate"]
             r.update(value=val, limit=m["limit"], passed=val <= m["limit"])
-            if m.get("min_n") and used.endswith("-sealed") and s["n"] < m["min_n"]:
+            if m.get("min_n") and "-sealed" in used and s["n"] < m["min_n"]:
                 r.update(passed=False, note=f"n {s['n']} < {m['min_n']}")
         elif m["metric"] == "recall":
             ok = s["recall"] >= m["limit"]
@@ -238,7 +238,7 @@ def main(argv: list[str] | None = None) -> int:
         if "ordinary-dev" not in names:
             raise SystemExit("[PAGEGUARD] the config's T is null: ordinary-dev must be among the sets")
         names = ["ordinary-dev"] + [n for n in names if n != "ordinary-dev"]
-    sealed = [n for n in names if n.endswith("-sealed")]
+    sealed = [n for n in names if "-sealed" in n]  # bs-sealed-v2 too
     if sealed and args.quick:
         raise SystemExit("[PAGEGUARD] --quick cannot touch a sealed set")
 

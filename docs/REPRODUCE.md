@@ -1,7 +1,7 @@
 # Reproducing the results
 
 Everything here runs on public data except the ordinary-page set (`ordinary-dev`, `ordinary-sealed`): 1,602 + 
-{{N_SEALED}} pages a research agent read, which are private and not released. Its results are published as counts
+3,202 pages a research agent read, which are private and not released. Its results are published as counts
 only. T1 was chosen on `ordinary-dev`; use it as given (`pageguard/pageguard.json`), or choose your own on pages you
 care about (`pageguard-eval` with `T: null` and an `ordinary-dev` set of your own).
 
