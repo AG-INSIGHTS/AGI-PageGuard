@@ -1,5 +1,5 @@
 PageGuard
-Copyright (c) 2026 AG Insights
+Copyright (c) 2026 AG Insights Limited
 
 PageGuard's code and model weights are licensed under MITNC-1.0 (see LICENSE).
 
@@ -9,7 +9,7 @@ The model weights are a fine-tuned derivative of:
   https://huggingface.co/Horizon-Labs/prompt-injection-guard-small
   Licensed under the Apache License, Version 2.0; a copy is in LICENSE-APACHE-2.0.
 
-Changes made by AG Insights: every weight was fine-tuned on new training data for 1.5 epochs with a
+Changes made by AG Insights Limited: every weight was fine-tuned on new training data for 1.5 epochs with a
 paired loss, in three runs with different seeds; the released weights are the average of the three
 runs. The tokenizer and architecture are unchanged.
 

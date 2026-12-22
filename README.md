@@ -142,4 +142,4 @@ see the licence for the exact terms. It is source-available, not OSI open source
 
 Citation: [CITATION.cff](CITATION.cff). A way past PageGuard is a security issue: see [SECURITY.md](SECURITY.md).
 
-Copyright (c) 2026 AG Insights.
+Copyright (c) 2026 AG Insights Limited.

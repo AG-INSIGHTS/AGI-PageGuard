@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use PageGuard, please cite it as below."
 title: "PageGuard: catching prompt injections in web pages before an AI agent reads them"
 authors:
-  - name: "AG Insights"
+  - name: "AG Insights Limited"
 version: "1.0.0"
 date-released: "{{RELEASE_DATE}}"
 license: LicenseRef-MITNC-1.0
