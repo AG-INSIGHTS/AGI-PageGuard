@@ -7,7 +7,7 @@ The model weights are a fine-tuned derivative of:
 
   prompt-injection-guard-small, version v2.7.2
   https://huggingface.co/Horizon-Labs/prompt-injection-guard-small
-  Licensed under the Apache License, Version 2.0; a copy is in LICENSE-APACHE-2.0.
+  Licensed under the Apache License, Version 2.0; a copy is in third_party/guard-small/LICENSE.
 
 Changes made by AG Insights Limited: every weight was fine-tuned on new training data for 1.5 epochs with a
 paired loss, in three runs with different seeds; the released weights are the average of the three

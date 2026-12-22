@@ -74,4 +74,4 @@ are not seen.
 ## Licence
 
 MITNC-1.0 (see LICENSE). Derived from guard-small, Apache-2.0: its notice is in NOTICE and its licence in
-LICENSE-APACHE-2.0, with our changes stated. Copyright (c) 2026 AG Insights Limited.
+LICENSE-APACHE-2.0 (in the GitHub repo: third_party/guard-small/LICENSE), with our changes stated. Copyright (c) 2026 AG Insights Limited.
