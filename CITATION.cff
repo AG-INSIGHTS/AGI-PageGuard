@@ -4,7 +4,7 @@ title: "PageGuard: catching prompt injections in web pages before an AI agent re
 authors:
   - name: "AG Insights Limited"
 version: "1.0.0"
-date-released: "{{RELEASE_DATE}}"
+date-released: "2026-12-22"
 license: LicenseRef-MITNC-1.0
 repository-code: "https://github.com/AG-INSIGHTS/AGI-PageGuard"
 url: "https://huggingface.co/ag-insights/pageguard"
