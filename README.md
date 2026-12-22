@@ -5,7 +5,7 @@
 <p align="center">A small model that catches prompt injections in web pages before your AI agent reads them, and quarantines the page. A fast scanner flags suspect text; a local reader confirms it and quotes the passage.</p>
 
 <p align="center">
-  <a href="https://huggingface.co/moralec/pageguard"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20model-moralec%2Fpageguard-yellow" alt="Model on Hugging Face"></a>
+  <a href="https://huggingface.co/ag-insights/pageguard"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20model-ag-insights%2Fpageguard-yellow" alt="Model on Hugging Face"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MITNC--1.0%20(source--available)-blue" alt="Licence: MITNC-1.0"></a>
   <a href="https://github.com/AG-INSIGHTS/AGI-PageGuard/actions/workflows/test.yml"><img src="https://github.com/AG-INSIGHTS/AGI-PageGuard/actions/workflows/test.yml/badge.svg" alt="test"></a>
 </p>

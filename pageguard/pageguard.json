@@ -1,6 +1,6 @@
 {
  "name": "pageguard-v1",
- "model": "moralec/pageguard",
+ "model": "ag-insights/pageguard",
  "model_id": "pageguard v1 (guard-small v2.7.2 fine-tune, mean of 3 seeds)",
  "W": 512,
  "O": 128,
