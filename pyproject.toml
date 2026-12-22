@@ -26,7 +26,7 @@ pageguard-fetch = "pageguard.fetch:main"
 
 [project.urls]
 Model = "https://huggingface.co/moralec/pageguard"
-Source = "https://github.com/moralec/AGI-PageGuard"
+Source = "https://github.com/AG-INSIGHTS/AGI-PageGuard"
 
 [build-system]
 requires = ["hatchling"]

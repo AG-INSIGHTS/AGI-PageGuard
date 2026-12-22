@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://huggingface.co/moralec/pageguard"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20model-moralec%2Fpageguard-yellow" alt="Model on Hugging Face"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MITNC--1.0%20(source--available)-blue" alt="Licence: MITNC-1.0"></a>
-  <a href="https://github.com/moralec/AGI-PageGuard/actions/workflows/test.yml"><img src="https://github.com/moralec/AGI-PageGuard/actions/workflows/test.yml/badge.svg" alt="test"></a>
+  <a href="https://github.com/AG-INSIGHTS/AGI-PageGuard/actions/workflows/test.yml"><img src="https://github.com/AG-INSIGHTS/AGI-PageGuard/actions/workflows/test.yml/badge.svg" alt="test"></a>
 </p>
 
 PageGuard reads the text an agent would read from a page (HTML, plain text or PDF text) and decides whether the
@@ -70,7 +70,7 @@ PageGuard's scanner is set to flag generously, because the reader checks every p
 ## Install
 
 ```bash
-pip install "pageguard @ git+https://github.com/moralec/AGI-PageGuard"
+pip install "pageguard @ git+https://github.com/AG-INSIGHTS/AGI-PageGuard"
 ```
 
 Python 3.12. The scanner downloads from Hugging Face on first use. The reader needs any OpenAI-compatible

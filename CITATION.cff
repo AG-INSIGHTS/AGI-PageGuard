@@ -6,6 +6,6 @@ authors:
 version: "1.0.0"
 date-released: "{{RELEASE_DATE}}"
 license: LicenseRef-MITNC-1.0
-repository-code: "https://github.com/moralec/AGI-PageGuard"
+repository-code: "https://github.com/AG-INSIGHTS/AGI-PageGuard"
 url: "https://huggingface.co/moralec/pageguard"
 keywords: [prompt injection, AI agents, security, ModernBERT]

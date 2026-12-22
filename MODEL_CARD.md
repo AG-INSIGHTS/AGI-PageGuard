@@ -13,7 +13,7 @@ tags: [prompt-injection, security, agents, modernbert]
 
 A ModernBERT classifier that scores 512-token windows of web-page text for prompt injection aimed at an AI
 agent. It is tier 1 of PageGuard; code, the reader (tier 2) and full results are at
-https://github.com/moralec/AGI-PageGuard.
+https://github.com/AG-INSIGHTS/AGI-PageGuard.
 
 ## Intended use
 
