@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://huggingface.co/ag-insights/pageguard"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20model-ag--insights%2Fpageguard-yellow" alt="Model on Hugging Face"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MITNC--1.0%20(source--available)-blue" alt="Licence: MITNC-1.0"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MITNC--1.1%20(source--available)-blue" alt="Licence: MITNC-1.1"></a>
   <a href="https://github.com/AG-INSIGHTS/PageGuard/actions/workflows/test.yml"><img src="https://github.com/AG-INSIGHTS/PageGuard/actions/workflows/test.yml/badge.svg" alt="test"></a>
 </p>
 
@@ -131,12 +131,14 @@ counts from that set are published. Details: [MODEL_CARD.md](MODEL_CARD.md).
 
 | Part | Licence |
 |---|---|
-| Code | [MITNC-1.0](LICENSE) |
-| Model weights | [MITNC-1.0](LICENSE); derived from guard-small, Apache-2.0 (see [NOTICE](NOTICE)) |
-| Test-set manifests | our labels and structure MITNC-1.0; quoted text keeps its source's licence and copyright (`sets/sources.json`, and each row's source) |
+| Code | [MITNC-1.1](LICENSE) |
+| Model weights | [MITNC-1.1](LICENSE); derived from guard-small, Apache-2.0 (see [NOTICE](NOTICE)) |
+| Test-set manifests | our labels and structure MITNC-1.1; quoted text keeps its source's licence and copyright (`sets/sources.json`, and each row's source) |
 
-MITNC-1.0 is MIT, except that it does not grant rights to Anthropic, its affiliates, or anyone acting for them;
-see the licence for the exact terms. It is source-available, not OSI open source.
+MITNC-1.1 is MIT, except that it does not grant rights to Anthropic, its affiliates, or anyone acting for them;
+see the licence for the exact terms. It restricts the company, not its users: you may work on PageGuard with any
+tool you choose, Claude included, and nothing Anthropic does with what you send puts you in breach.
+It is source-available, not OSI open source.
 
 ## Cite and report
 

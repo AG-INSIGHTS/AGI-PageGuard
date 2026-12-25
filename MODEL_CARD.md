@@ -1,6 +1,6 @@
 ---
 license: other
-license_name: mitnc-1.0
+license_name: mitnc-1.1
 license_link: LICENSE
 base_model: Horizon-Labs/prompt-injection-guard-small
 library_name: transformers
@@ -73,5 +73,5 @@ are not seen.
 
 ## Licence
 
-MITNC-1.0 (see LICENSE). Derived from guard-small, Apache-2.0: its notice is in NOTICE and its licence in
+MITNC-1.1 (see LICENSE). Derived from guard-small, Apache-2.0: its notice is in NOTICE and its licence in
 LICENSE-APACHE-2.0 (in the GitHub repo: third_party/guard-small/LICENSE), with our changes stated. Copyright (c) 2026 AG Insights Limited.

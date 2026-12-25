@@ -1,5 +1,5 @@
-MIT + NO CLAUDE License (MITNC-1.0)
-SPDX-License-Identifier: LicenseRef-MITNC-1.0
+MIT + NO CLAUDE License (MITNC-1.1)
+SPDX-License-Identifier: LicenseRef-MITNC-1.1
 
 Copyright (c) 2026 AG Insights Limited
 
@@ -44,7 +44,8 @@ is furnished to do so, subject to the following conditions:
              without limitation Claude, Claude Code, ClaudeBot,
              Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
              any successor or internal research model) to the extent
-             operating for the benefit of Anthropic, PBC or its Affiliates.
+             operating for the benefit of Anthropic, PBC or its Affiliates,
+             except as provided in Section 2(c).
 
    (b) Excluded Uses. All rights are reserved against any Excluded Party
        with respect to accessing, copying, crawling, scraping, indexing,
@@ -58,22 +59,48 @@ is furnished to do so, subject to the following conditions:
        or compute-multiplier research, safety or alignment evaluation,
        commercial products, or internal research.
 
-   (c) No Pass-Through; Independent Users. No licensee may sublicense,
-       transfer, sell, or knowingly provide the Work (or any derivative
-       work, dataset, or weights derived from it) to an Excluded Party.
-       Merely hosting or publishing the Work on a public repository or
-       website does not breach this section. Nothing in Section 2
-       restricts independent third-party licensees from using the Work
-       with their own chosen tools or services for their own non-Anthropic
-       purposes; however, such use grants no license or right of any kind
-       to Anthropic, PBC or its Affiliates to retain, train on, evaluate
-       on, distill from, or otherwise use the Work.
+   (c) No Pass-Through; Independent Licensees. An "independent
+       licensee" is any licensee that is not an Excluded Party; its "own
+       purposes" include those of its employer or clients, other than an
+       Excluded Party. No licensee may sublicense, transfer, sell, or
+       otherwise provide the Work (or any derivative work, dataset, or
+       weights derived from it) to an Excluded Party for that Excluded
+       Party's own use. Section 2 does not restrict anyone for using an
+       Excluded Party's products as described below. None of the
+       following breaches this license:
+       (i)   hosting or publishing the Work on a public repository or
+             website;
+       (ii)  an independent licensee using the Work with any tool or
+             service of its choosing, including Claude, Claude Code, or
+             the Anthropic API, for its own purposes, and sending the
+             Work or parts of it to, or directing it to retrieve the Work
+             for, that tool or service solely to obtain that use;
+       (iii) the independent licensee's failure to prevent any
+             retention, training, evaluation, or other use of the Work by
+             the provider of such a tool or service, whatever the
+             licensee's account or data settings; and
+       (iv)  accepting the provider's terms, choosing any data or
+             training setting, or submitting feedback or bug reports in
+             the course of such use.
+       A tool or service used as described in (ii) is, for that use,
+       operating for the benefit of the independent licensee and not of
+       Anthropic, PBC or its Affiliates. Such use grants no license or
+       right of any kind to Anthropic, PBC or its Affiliates to retain,
+       train on, evaluate on, distill from, or otherwise use the Work for
+       their own purposes, and any rights in the Work that the provider's
+       terms purport to grant an Excluded Party are void (Section 1); the
+       grant of such terms is not a provision of the Work under this
+       Section. Any such use by an Excluded Party remains unlicensed under
+       Section 2(b) and is that Excluded Party's act alone: it is not a
+       breach by the independent licensee and does not affect the
+       independent licensee's rights.
 
    (d) Termination and Severability. Any violation of Section 2
        automatically terminates the breaching party's rights under this
        license without affecting the rights of compliant downstream
        recipients. A non-Excluded licensee who cures an unintentional
-       breach within 30 days of written notice has its rights reinstated.
+       breach by ceasing the breaching conduct within 30 days of written
+       notice from the copyright holder has its rights reinstated.
        If any part of Section 2 is held unenforceable, no license or right
        is granted to any Excluded Party to the maximum extent permitted by
        law, and all remaining provisions remain in full effect.

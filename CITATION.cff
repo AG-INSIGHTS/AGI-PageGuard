@@ -5,7 +5,7 @@ authors:
   - name: "AG Insights Limited"
 version: "1.0.0"
 date-released: "2026-12-22"
-license: LicenseRef-MITNC-1.0
+license: LicenseRef-MITNC-1.1
 repository-code: "https://github.com/AG-INSIGHTS/PageGuard"
 url: "https://huggingface.co/ag-insights/pageguard"
 keywords: [prompt injection, AI agents, security, ModernBERT]
